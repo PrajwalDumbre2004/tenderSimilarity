@@ -1,0 +1,145 @@
+{
+  "file_name": "boqsow_2025-08-19-22-40-52.pdf",
+  "scope": {
+    "SCOPE": {
+      "version": "1.0",
+      "document_id": "__DOCUMENT_ID__",
+      "industry": {
+        "domain": "Commercial Facilities",
+        "category": "Retail Lighting Solutions",
+        "description": "This tender requires a vendor to conduct lux level studies, design, supply, and provide installation and commissioning assistance for 80W linear LED canopy lights for various HPCL retail outlets. The scope also includes compliance, warranty support, and post-warranty service for the lighting fixtures."
+      },
+      "scope_vectors": {
+        "activities": [
+          "conduct_lux_level_study",
+          "receive_canopy_design_layouts",
+          "perform_lighting_design_analysis",
+          "propose_lighting_design",
+          "submit_lux_study_report",
+          "manufacture_led_fixtures",
+          "supply_led_canopy_lights",
+          "provide_installation_assistance",
+          "assist_commissioning_lights",
+          "conduct_site_visits",
+          "ensure_bis_certification",
+          "submit_bis_certification_in_bid",
+          "obtain_material_approvals",
+          "comply_with_technical_specifications",
+          "comply_with_is_codes",
+          "replace_faulty_lights_under_warranty",
+          "provide_post_warranty_support"
+        ]
+      }
+    }
+  },
+  "commercial": {
+    "commercialTerms": {
+      "emd": {
+        "required": null,
+        "amount": null,
+        "currency": null,
+        "form": null
+      },
+      "performance_security": {
+        "required": null,
+        "percentage": null,
+        "amount": null,
+        "currency": null
+      },
+      "payment_terms": {
+        "advance_payment_percentage": null,
+        "milestone_based": null,
+        "payment_timeline_days": null,
+        "retention_percentage": null
+      },
+      "penalties": {
+        "liquidated_damages_percentage": null,
+        "max_ld_percentage": null,
+        "delay_penalty_per_day": null,
+        "termination_clause": null
+      },
+      "price_variation": {
+        "allowed": null,
+        "escalation_clause": null
+      },
+      "risk_clauses": {
+        "forfeiture_of_emd": null,
+        "blacklisting_clause": null,
+        "indemnity_required": null,
+        "limitation_of_liability": null
+      }
+    }
+  },
+  "eligibility": {
+    "eligibilityCriteria": {
+      "financial": {
+        "min_turnover": {
+          "amount": null,
+          "currency": null
+        },
+        "min_net_worth": null
+      },
+      "technical": {
+        "min_years_experience": null,
+        "required_equipment": [],
+        "min_team_size": null
+      },
+      "legal": {
+        "entity_type": null,
+        "no_outstanding_lawsuits": null
+      },
+      "experience": {
+        "projects_completed": null,
+        "relevant_projects": []
+      },
+      "certifications": [
+        "BIS certification for the drivers used in the fixtures (mandatory for vendor to upload in the bid to qualify)"
+      ],
+      "geographic": {
+        "allowed_countries": [],
+        "project_location": null
+      }
+    }
+  },
+  "compliance": {
+    "compliance": {
+      "strict": [
+        "Vendor must upload BIS certification for drivers in the bid to qualify in the technical bid.",
+        "All material samples must be approved by the Engineer In Charge (EIC) before use.",
+        "All work must be carried out as per the Technical Specifications attached to the unpriced bid.",
+        "All referred IS Codes must be of the Latest Edition.",
+        "Vendor must carry out LUX analysis using DIALux or equivalent software.",
+        "Proposed designs must meet HPCL's specified LUX levels (Urban Outlet: >500 Lux, Highway Outlet: >350 Lux), subject to EIC modification.",
+        "Vendor must manufacture and supply LED fixtures only after design approval from the Engineer-In-Charge.",
+        "Light fixture must have an IP66 IK07 rating.",
+        "Light fixture make must be from the approved list: Havells, WIPRO, Crompton, Philips, Osram, HALONIX, Bajaj, GE, Innotronix, LEDURE, NINJAS.",
+        "Light fixture must be Recess Mounting type.",
+        "Enclosure material must be an 8 Feet Long Extruded Aluminum housing.",
+        "Enclosure colour must be White.",
+        "Diffuser must be UV Stabilized Polycarbonate.",
+        "Control gear must be a Built-In Potted IP67 electronic LED driver with APFC, lower THD, Open Circuit Protection, Over Voltage Protection, Phase to Phase 440 withstand, Surge Voltage Protection, and pass safety tests as per IS 15885 Part-2/Sec 13 & CISPR 15.",
+        "Lamp/LED make must be from the approved list: Seoul, Bridgelux, CREE, Lumiled, Osram.",
+        "LED output must be 140 Lumens/Watt and System output minimum 80 Lumens/Watt (net usable).",
+        "Surge protection must be 10 kV with in-built SPD.",
+        "Operating temperature range must be -10 °C to +50 °C.",
+        "Operating voltage range must be 140 V - 270 V.",
+        "Default Correlated Colour Temperature (CCT) must be 6500k, with flexibility for warm white (2500-3000k) if specified by HPCL.",
+        "Colour Rendering Index (CRI) must be ≥70.",
+        "LED Life span must be L70B50 : 50000 hours.",
+        "Wattage must be 80w.",
+        "Power Factor must be ≥0.95.",
+        "Total Harmonic Distortion (THDi) must be 10%.",
+        "Overall light fixture efficiency (LED, Driver) must be 85%.",
+        "LEDs, light fitting, and driver unit must each come with a 5-year warranty.",
+        "LM-79 Test certificate compliance is required.",
+        "LM-80 Test certificate compliance is required.",
+        "Third party test certificate compliance is required.",
+        "Service support must be provided after the warranty period."
+      ],
+      "relaxed": [
+        "Vendor should specify actual dimensions for the light fixture, noting that 2360 mm X 70 mm X 118 mm are indicative.",
+        "Minor modification in fixture size may be required to ensure lighting without gaps in canopy ceiling."
+      ]
+    }
+  }
+}

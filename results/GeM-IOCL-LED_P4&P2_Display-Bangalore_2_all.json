@@ -1,0 +1,110 @@
+{
+  "file_name": "GeM-IOCL-LED P4&P2 Display-Bangalore (2).pdf",
+  "scope": {
+    "SCOPE": {
+      "version": "1.0",
+      "document_id": "GEM/2025/B/5935660",
+      "industry": {
+        "domain": "General",
+        "category": "Services",
+        "description": "This tender is for the procurement of undefined services through a custom bid functionality, with a contract duration of 1 year. It requires compliance with statutory regulations, service level agreements, and various terms and conditions for Indian Oil Corporation Limited."
+      },
+      "scope_vectors": {
+        "activities": [
+          "provide_services",
+          "ensure_regulatory_compliance",
+          "adhere_to_service_level_agreements",
+          "comply_with_contractual_terms",
+          "prepare_and_submit_bid_documents",
+          "perform_contract_administration"
+        ]
+      }
+    }
+  },
+  "commercial": {
+    "commercialTerms": {
+      "emd": {
+        "required": false,
+        "amount": null,
+        "currency": null,
+        "form": null
+      },
+      "performance_security": {
+        "required": true,
+        "percentage": 5.0,
+        "amount": null,
+        "currency": null
+      },
+      "payment_terms": {
+        "advance_payment_percentage": null,
+        "milestone_based": null,
+        "payment_timeline_days": null,
+        "retention_percentage": null
+      },
+      "penalties": {
+        "liquidated_damages_percentage": null,
+        "max_ld_percentage": null,
+        "delay_penalty_per_day": null,
+        "termination_clause": true
+      },
+      "price_variation": {
+        "allowed": null,
+        "escalation_clause": null
+      },
+      "risk_clauses": {
+        "forfeiture_of_emd": null,
+        "blacklisting_clause": null,
+        "indemnity_required": null,
+        "limitation_of_liability": null
+      }
+    }
+  },
+  "eligibility": {
+    "eligibilityCriteria": {
+      "financial": {
+        "min_turnover": {
+          "amount": null,
+          "currency": null
+        },
+        "min_net_worth": null
+      },
+      "technical": {
+        "min_years_experience": null,
+        "required_equipment": [],
+        "min_team_size": null
+      },
+      "legal": {
+        "entity_type": null,
+        "no_outstanding_lawsuits": null
+      },
+      "experience": {
+        "projects_completed": null,
+        "relevant_projects": []
+      },
+      "certifications": [
+        "Registration with Competent Authority (for bidders from countries sharing a land border with India)"
+      ],
+      "geographic": {
+        "allowed_countries": [],
+        "project_location": null
+      }
+    }
+  },
+  "compliance": {
+    "compliance": {
+      "strict": [
+        "Ensure compliance with all applicable laws/acts/rules, including but not limited to Labour Laws (The Minimum Wages Act, 1948, The Payment of Wages Act, 1936, The Payment of Bonus Act, 1965, The Equal Remuneration Act, 1976, The Payment of Gratuity Act, 1972).",
+        "Bidders from a country sharing a land border with India must be registered with the Competent Authority to be eligible to bid and undertake compliance of this requirement.",
+        "The service proposed for procurement must comply with all Regulatory/Statutory requirements.",
+        "The service proposed for procurement must comply with the Scope of Work (SOW), Special Terms & Conditions (STC), and Service Level Agreement (SLA).",
+        "Bid offers must maintain a validity of 180 days from the bid end date.",
+        "Comply with the Make in India (MII) policy.",
+        "Upload Additional Doc 1, Additional Doc 2, Additional Doc 3, and Additional Doc 4 as requested in the ATC.",
+        "Upload supporting documents to prove eligibility for exemption if seeking exemption from Experience/Turnover Criteria."
+      ],
+      "relaxed": [
+        "EMD and Performance security (ePBG) should be in favour of the Beneficiary, wherever applicable."
+      ]
+    }
+  }
+}

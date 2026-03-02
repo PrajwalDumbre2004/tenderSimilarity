@@ -1,0 +1,128 @@
+{
+  "file_name": "HPCL_Salem_Linear Lights_2560 Nos_GEM-2025-B-6587008_Tender Doc (1).pdf",
+  "scope": {
+    "SCOPE": {
+      "version": "1.0",
+      "document_id": "GEM/2025/B/6587008",
+      "industry": {
+        "domain": "Energy",
+        "category": "Lighting Solutions",
+        "description": "This tender is for the design of lux levels using LED lighting at various outlets and the supply of 80W LED linear canopy lights for Hindustan Petroleum Corporation Ltd."
+      },
+      "scope_vectors": {
+        "activities": [
+          "perform_lux_study_design",
+          "supply_led_canopy_lights",
+          "deliver_products",
+          "ensure_legal_and_labor_law_compliance",
+          "meet_local_content_requirements",
+          "comply_with_general_terms_and_conditions"
+        ]
+      }
+    }
+  },
+  "commercial": {
+    "commercialTerms": {
+      "emd": {
+        "required": true,
+        "amount": 270000,
+        "currency": null,
+        "form": "RTGS / internet banking"
+      },
+      "performance_security": {
+        "required": true,
+        "percentage": 5.0,
+        "amount": null,
+        "currency": null
+      },
+      "payment_terms": {
+        "advance_payment_percentage": null,
+        "milestone_based": null,
+        "payment_timeline_days": null,
+        "retention_percentage": null
+      },
+      "penalties": {
+        "liquidated_damages_percentage": null,
+        "max_ld_percentage": null,
+        "delay_penalty_per_day": null,
+        "termination_clause": "Immediate termination of the contract and further legal action in accordance with the laws for false declaration and non-compliance regarding restrictions on procurement from countries sharing a land border with India."
+      },
+      "price_variation": {
+        "allowed": null,
+        "escalation_clause": null
+      },
+      "risk_clauses": {
+        "forfeiture_of_emd": null,
+        "blacklisting_clause": null,
+        "indemnity_required": null,
+        "limitation_of_liability": null
+      }
+    }
+  },
+  "eligibility": {
+    "eligibilityCriteria": {
+      "financial": {
+        "min_turnover": {
+          "amount": 4000000,
+          "currency": "INR"
+        },
+        "min_net_worth": null
+      },
+      "technical": {
+        "min_years_experience": 1,
+        "required_equipment": [],
+        "min_team_size": null
+      },
+      "legal": {
+        "entity_type": [
+          "Eligible Micro and Small Enterprises (MSEs)"
+        ],
+        "no_outstanding_lawsuits": null
+      },
+      "experience": {
+        "projects_completed": null,
+        "relevant_projects": [
+          "Supplied same or similar Category Products for 40% of bid quantity to any Central/State Govt Organization/PSU in at least one of the last three Financial years before the bid opening date"
+        ]
+      },
+      "certifications": [],
+      "geographic": {
+        "allowed_countries": [
+          "Only Class-I and Class-II Local suppliers as per MII order dated 04.06.2020 are eligible to bid.",
+          "Bidders from a country which shares a land border with India will be eligible only if registered with the Competent Authority."
+        ],
+        "project_location": null
+      }
+    }
+  },
+  "compliance": {
+    "compliance": {
+      "strict": [
+        "The bid is governed by GeM General Terms and Conditions (GTC).",
+        "GeM Sellers/Service Providers must comply with all applicable laws/acts/rules, including all Labour Laws (e.g., The Minimum Wages Act, 1948, The Payment of Wages Act, 1936, The Payment of Bonus Act, 1965, The Equal Remuneration Act, 1976, The Payment of Gratuity Act, 1972). Non-compliance will be treated as a breach of contract.",
+        "Bidders from countries sharing a land border with India must be registered with the Competent Authority. Bidder must undertake compliance, and false declarations or non-compliance will lead to immediate contract termination and legal action.",
+        "Additional items in category-based bids must be added through bunching (category-based items, custom catalogs, or BoQ) and not via Additional Terms and Conditions (ATC) or Scope of Work.",
+        "Bidders must ensure their participation aligns with MSME policy and Public Procurement (Preference to Make in India) Policy.",
+        "Only Class-I and Class-II Local suppliers, as per MII order dated 04.06.2020, are eligible to bid. Non-Local suppliers are not eligible to participate.",
+        "To qualify as a Class 1 Local Supplier, a minimum of 50% local content is required. To qualify as a Class 2 Local Supplier, a minimum of 20% local content is required.",
+        "To avail Purchase preference for Make in India, the bidder must upload an OEM certificate detailing local content percentage and value addition locations with the bid.",
+        "If the bid value exceeds Rs 10 Crore, the declaration relating to the percentage of local content must be certified by a statutory auditor or cost auditor (if the OEM is a company) or by a practicing cost accountant or a chartered accountant (for OEMs other than companies), as per Public Procurement (Preference to Make in India) order 2017 dated 04.06.2020.",
+        "To avail MSE Purchase preference, the bidder must be the manufacturer/OEM of the offered product or the service provider of the offered service. Traders/resellers are excluded from purchase preference.",
+        "To receive MSE benefits, the seller must be validated online in their GeM profile and validated and approved by the Buyer after evaluation of documents submitted.",
+        "The bidder must submit all requested documents, including those for Experience Criteria (relevant contracts and delivery acceptance certificates), Past Performance, Bidder Turnover (certified Audited Balance Sheets or CA/Cost Accountant certificate), OEM Authorization Certificate, OEM Annual Turnover, additional documents as requested in ATC, and compliance of BoQ specification.",
+        "If seeking exemption from Experience/Turnover Criteria, supporting documents proving eligibility for exemption must be uploaded.",
+        "Relevant documentary evidence for any Purchase preference eligibility shall be uploaded along with the bid.",
+        "Bidders must ensure compliance with system-generated bid template clauses for Bid Details, EMD, ePBG, MII, and MSE Purchase Preference sections, and not rely on Buyer added ATC Clauses if they contravene these, unless otherwise allowed by GeM GTC.",
+        "All bidders shall comply with the Buyer Organization's specific Integrity Pact and upload a scanned copy of the signed integrity pact as per Buyer organization's policy along with the bid.",
+        "Bidders seeking EMD exemption must submit valid supporting documents for the relevant category as per GeM GTC with the bid. Only manufacturers for goods and Service Providers for Services under the MSE category are eligible for exemption from EMD; traders are excluded.",
+        "If submitting EMD online via RTGS/internet banking, it must be transferred to Hindustan Petroleum Corporation Ltd, Account No. 10404415390, IFSC SBIN0009930, State Bank of India, Branch: Industrial Finance Branch, and confirmation sent to jjayakarthik@hpcl.in.",
+        "For online EMD transfer, the bidder must indicate the bid number and name of the bidding entity in the transaction details field and upload a scanned copy/proof of the Online Payment Transfer along with the bid.",
+        "Bidders must comply with the Option Clause terms, including the Purchaser's right to increase or decrease the quantity (up to 25%) and corresponding adjustments to the delivery period."
+      ],
+      "relaxed": [
+        "EMD and Performance Security (if applicable) should be in favor of the Beneficiary.",
+        "Bidders are advised to thoroughly study and understand the bid, including ATC, before submitting their quote."
+      ]
+    }
+  }
+}

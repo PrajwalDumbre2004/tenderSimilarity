@@ -1,0 +1,136 @@
+{
+  "file_name": "Scope of Work-IOCL-LED P4&P2 Display-Bangalore (1).pdf",
+  "scope": {
+    "SCOPE": {
+      "version": "1.0",
+      "document_id": "__DOCUMENT_ID__",
+      "industry": {
+        "domain": "Audiovisual Technology",
+        "category": "LED Display Systems",
+        "description": "This tender is for the procurement, supply, installation, and commissioning of outdoor and indoor LED video walls, including adherence to specific technical requirements, mounting structures, and a one-year OEM warranty."
+      },
+      "scope_vectors": {
+        "activities": [
+          "supply_led_video_wall_systems",
+          "install_led_video_wall_systems",
+          "commission_led_video_wall_systems",
+          "provide_on_site_oem_warranty",
+          "adhere_to_technical_specifications",
+          "supply_standard_accessories",
+          "supply_mounting_structure",
+          "install_mounting_structure",
+          "apply_primer_to_mounting_structure",
+          "apply_acp_cladding_to_mounting_structure",
+          "supply_acp_sheet_for_bird_protection",
+          "install_acp_sheet_for_bird_protection",
+          "ensure_24x7_operation_capability",
+          "obtain_product_certifications",
+          "obtain_iso_certifications"
+        ]
+      }
+    }
+  },
+  "commercial": {
+    "commercialTerms": {
+      "emd": {
+        "required": null,
+        "amount": null,
+        "currency": null,
+        "form": null
+      },
+      "performance_security": {
+        "required": null,
+        "percentage": null,
+        "amount": null,
+        "currency": null
+      },
+      "payment_terms": {
+        "advance_payment_percentage": null,
+        "milestone_based": null,
+        "payment_timeline_days": null,
+        "retention_percentage": null
+      },
+      "penalties": {
+        "liquidated_damages_percentage": null,
+        "max_ld_percentage": null,
+        "delay_penalty_per_day": null,
+        "termination_clause": null
+      },
+      "price_variation": {
+        "allowed": null,
+        "escalation_clause": null
+      },
+      "risk_clauses": {
+        "forfeiture_of_emd": null,
+        "blacklisting_clause": null,
+        "indemnity_required": null,
+        "limitation_of_liability": null
+      }
+    }
+  },
+  "eligibility": {
+    "eligibilityCriteria": {
+      "financial": {
+        "min_turnover": {
+          "amount": null,
+          "currency": null
+        },
+        "min_net_worth": null
+      },
+      "technical": {
+        "min_years_experience": null,
+        "required_equipment": [],
+        "min_team_size": null
+      },
+      "legal": {
+        "entity_type": null,
+        "no_outstanding_lawsuits": null
+      },
+      "experience": {
+        "projects_completed": null,
+        "relevant_projects": []
+      },
+      "certifications": [
+        "CE",
+        "FCC",
+        "CB",
+        "EMC",
+        "ISO"
+      ],
+      "geographic": {
+        "allowed_countries": [],
+        "project_location": null
+      }
+    }
+  },
+  "compliance": {
+    "compliance": {
+      "strict": [
+        "All technical specifications for the LED Video Wall systems must meet or exceed the specified bid requirements for Construction and Performance, Maintenance, Ports and Connectivity.",
+        "The P4 model LED Video wall outdoor must have an IP Rating (Front) of IP65, IP Rating (Rear) of IP65, a 24x7 Duty Cycle, and a 1-year On Site OEM Warranty.",
+        "The P2 model LED Video wall indoor must have an IP Rating (Front) of IP30, IP Rating (Rear) of IP45, a 24x7 Duty Cycle, a 1-year On Site OEM Warranty, and connectivity including Ethernet Port, HDMI, and Wi-fi.",
+        "The LED Display System must meet or exceed a minimum calibrated brightness of 6500 Nits.",
+        "The LED Display System must meet or exceed a contrast ratio of 5000:1.",
+        "The LED Display System must have a uniformity of brightness across the screen of 95.0 - 99.0 or higher.",
+        "The light source must have a life of 100000 Hours or higher.",
+        "The LED Display System must have a fanless design.",
+        "The LED Display System must support Front or Rear maintenance.",
+        "The LED Display System must have a 24x7 duty cycle.",
+        "The maximum power consumption (per square meter) must be 500, 600, 700, 800, 900, 1000, 1100, 1200, or higher.",
+        "The mounting arrangement must be Wall/Pole or higher.",
+        "The LED Display System must have 1 or 2 USB Ports.",
+        "The LED Display System must have 2 or more Gigabit Ethernet Ports.",
+        "Wireless Connectivity must be Yes or No. If Yes, the type of Wi-fi Connectivity must be 802.11b/g/n, 802.11ac, or NA.",
+        "Available certifications must include CE, FCC, CB, EMC, or higher.",
+        "ISO Certifications must be available.",
+        "Standard accessories to be supplied must include a User Manual and a Power cable from the nearest power point.",
+        "An ACP Sheet at the top of the structure, having a depth of 450mm to avoid bird drops at the Screen, must be supplied.",
+        "A mounting structure (Mild Steel) with protectomastic primer (100 micron) and ACP cladding must be supplied.",
+        "An On Site OEM Warranty of 1 year must be provided.",
+        "Installation and Commissioning must be included in the Scope of Supply.",
+        "The Price Reduction clause / Liquidated Damages for delayed delivery must be as per GeM GTC."
+      ],
+      "relaxed": []
+    }
+  }
+}

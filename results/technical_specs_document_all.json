@@ -1,0 +1,147 @@
+{
+  "file_name": "technical_specs_document.pdf",
+  "scope": {
+    "SCOPE": {
+      "version": "1.0",
+      "document_id": "__DOCUMENT_ID__",
+      "industry": {
+        "domain": "Energy",
+        "category": "Lighting Systems Installation",
+        "description": "This tender covers the design, supply, installation support, and commissioning assistance for 80W linear LED canopy lights at various retail outlets. The scope includes conducting lux level studies, proposing designs, manufacturing, and providing post-warranty support for the lighting fixtures."
+      },
+      "scope_vectors": {
+        "activities": [
+          "conduct_lux_level_study",
+          "receive_canopy_design_layouts",
+          "recommend_lighting_fixtures",
+          "perform_dialux_analysis",
+          "propose_lighting_design",
+          "submit_lux_study_report",
+          "manufacture_led_fixtures",
+          "supply_led_fixtures",
+          "provide_installation_guidance",
+          "assist_commissioning_lights",
+          "ensure_bis_certification",
+          "upload_bid_certifications",
+          "obtain_material_samples_approval",
+          "adhere_to_technical_specifications",
+          "comply_with_is_codes",
+          "conduct_site_visits_for_warranty_claims",
+          "replace_faulty_lights_under_warranty",
+          "modify_fixture_dimensions_as_needed",
+          "ensure_product_compliance_with_test_certificates",
+          "provide_post_warranty_service_support"
+        ]
+      }
+    }
+  },
+  "commercial": {
+    "commercialTerms": {
+      "emd": {
+        "required": null,
+        "amount": null,
+        "currency": null,
+        "form": null
+      },
+      "performance_security": {
+        "required": null,
+        "percentage": null,
+        "amount": null,
+        "currency": null
+      },
+      "payment_terms": {
+        "advance_payment_percentage": null,
+        "milestone_based": null,
+        "payment_timeline_days": null,
+        "retention_percentage": null
+      },
+      "penalties": {
+        "liquidated_damages_percentage": null,
+        "max_ld_percentage": null,
+        "delay_penalty_per_day": null,
+        "termination_clause": null
+      },
+      "price_variation": {
+        "allowed": null,
+        "escalation_clause": null
+      },
+      "risk_clauses": {
+        "forfeiture_of_emd": null,
+        "blacklisting_clause": null,
+        "indemnity_required": null,
+        "limitation_of_liability": null
+      }
+    }
+  },
+  "eligibility": {
+    "eligibilityCriteria": {
+      "financial": {
+        "min_turnover": {
+          "amount": null,
+          "currency": null
+        },
+        "min_net_worth": null
+      },
+      "technical": {
+        "min_years_experience": null,
+        "required_equipment": [],
+        "min_team_size": null
+      },
+      "legal": {
+        "entity_type": null,
+        "no_outstanding_lawsuits": null
+      },
+      "experience": {
+        "projects_completed": null,
+        "relevant_projects": []
+      },
+      "certifications": [
+        "BIS certification"
+      ],
+      "geographic": {
+        "allowed_countries": [],
+        "project_location": "Salem Retail Regional Office"
+      }
+    }
+  },
+  "compliance": {
+    "compliance": {
+      "strict": [
+        "Vendor must upload BIS certification for the drivers used in the fixtures in the bid to qualify in the technical bid.",
+        "Samples of all materials must be approved by the Engineer In Charge (EIC) before use.",
+        "Materials and components, including light fixture and lamp/LED make, must be selected from the approved list provided in the Technical Specifications. HPCL's decision on make/brand selection is final.",
+        "All jobs must be carried out as per the Technical Specifications attached to the Unpriced (technical / commercial) bid.",
+        "All referenced IS Codes must be of the Latest Edition.",
+        "The light fixtures supplied must comply with the following technical specifications:",
+        "   - IP66 IK07 rating.",
+        "   - Recess Mounting type.",
+        "   - Enclosure material: 8 Feet Long Extruded Aluminum housing.",
+        "   - Enclosure color: White.",
+        "   - Diffuser: UV Stabilized, Polycarbonate.",
+        "   - Control Gear: Built-In Potted IP67 electronic LED driver with APFC, lower THD, Open Circuit Protection, Over Voltage Protection, Phase to Phase 440 withstand, Surge Voltage Protection, and safety tests as per IS 15885 Part-2/Sec 13 & CISPR 15.",
+        "   - LED output: 140 Lumens/Watt.",
+        "   - System output: Minimum 80 Lumens/Watt.",
+        "   - Surge Protection: 10 kV with in-built SPD.",
+        "   - Operating Temperature: -10 °C to +50 °C.",
+        "   - Operating Voltage Range: 140 V - 270 V.",
+        "   - Correlated Colour Temperature (CCT): 6500k, unless warm white (2500-3000k) is specifically assigned for trial.",
+        "   - Colour Rendering Index (CRI): ≥70.",
+        "   - LED Life Span: L70B50 : 50000 hours.",
+        "   - Wattage: 80W.",
+        "   - Power Factor: ≥0.95.",
+        "   - % THDi: 10%.",
+        "   - Efficiency of light fixture (LED, Driver): 85%.",
+        "   - Beam Angle: 60º for fixture along with diffuser.",
+        "The vendor must visit the outlets to carry out LUX analysis and submit the report to the HPCL Engineer in Charge.",
+        "LUX analysis must be performed using DIALux or equivalent software, proposing a design that meets HPCL's minimum LUX levels: >500 for Urban Outlets and >350 for Highway Outlets (note: these requirements may be modified by the EIC).",
+        "A 5-year warranty must be provided for LED components, the light fitting, and the driver unit.",
+        "Compliance certificates for LM-79, LM-80, and Third-Party testing must be provided.",
+        "Service support must be provided after the warranty period."
+      ],
+      "relaxed": [
+        "The vendor may be required to visit the site in addition to supply, for lux level designing, commissioning of lights, and installation guidance.",
+        "HPCL appreciates a sleek and elegant model, and minor modification in size may be required to achieve lighting without gaps in the canopy ceiling."
+      ]
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-02-27T10:03:02.403441",
+  "total_documents": 1,
+  "domains": [
+    {
+      "name": "Energy",
+      "categories": [
+        {
+          "name": "Lighting Solutions",
+          "document_count": 1,
+          "documents": [
+            "HPCL_Salem_Linear_Lights_2560_Nos_GEM-2025-B-6587008_Tender_Doc_1_all.json"
+          ]
+        }
+      ]
+    }
+  ]
+}

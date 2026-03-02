@@ -1,0 +1,194 @@
+{
+  "file_name": "Tender Doc-Linear Light Supply-Salem.pdf",
+  "scope": {
+    "SCOPE": {
+      "version": "1.0",
+      "document_id": "2400018905-HB-07750",
+      "industry": {
+        "domain": "Energy",
+        "category": "Petroleum Infrastructure Construction",
+        "description": "This tender outlines general works contracts for Hindustan Petroleum Corporation Limited (HPCL), covering the execution, completion, and commissioning of permanent and temporary works, including safety, quality, and project management responsibilities."
+      },
+      "scope_vectors": {
+        "activities": [
+          "manage_project_alignment_levels_and_correctness",
+          "rectify_work_errors_and_imperfections",
+          "seek_clarification_and_guidance_from_owner",
+          "prevent_site_nuisance_and_misuse",
+          "report_and_protect_archaeological_discoveries",
+          "provide_site_safety_and_protection_fencing",
+          "commence_work_within_stipulated_time",
+          "prepare_detailed_construction_program",
+          "execute_work_according_to_approved_schedule",
+          "provide_access_and_assistance_for_inspections_and_measurements",
+          "furnish_material_and_finish_samples_for_approval",
+          "submit_samples_for_testing",
+          "ensure_material_quality_matches_approved_samples",
+          "ensure_workmanship_quality_and_specifications_compliance",
+          "perform_quality_and_execution_tests",
+          "provide_test_assistance_instruments_labor_and_materials",
+          "manage_work_alterations_additions_and_deletions",
+          "execute_permanent_and_temporary_works_as_per_contract",
+          "perform_extra_additional_or_altered_works",
+          "conduct_site_investigation_and_assessments",
+          "assess_construction_resource_availability",
+          "review_drawings_and_materials_for_procurement",
+          "provide_all_materials_tools_equipment_and_labor",
+          "arrange_equipment_and_material_transportation",
+          "complete_works_and_commission_facilities",
+          "comply_with_hse_policy_and_safety_regulations",
+          "provide_first_aid_and_fire_safety_equipment",
+          "engage_licensed_personnel",
+          "obtain_work_at_height_permits",
+          "ensure_work_at_height_safety_measures",
+          "display_safety_notices",
+          "secure_unfinished_structures",
+          "provide_safety_training_to_workmen",
+          "monitor_overhead_electrical_lines",
+          "hand_over_completed_permanent_works",
+          "discharge_all_contractual_obligations",
+          "restore_damaged_facilities",
+          "interpret_contract_documents_and_technical_specifications",
+          "facilitate_owner_and_third_party_inspections"
+        ]
+      }
+    }
+  },
+  "commercial": {
+    "commercialTerms": {
+      "emd": {
+        "required": true,
+        "amount": null,
+        "currency": null,
+        "form": null
+      },
+      "performance_security": {
+        "required": true,
+        "percentage": 10,
+        "amount": null,
+        "currency": null
+      },
+      "payment_terms": {
+        "advance_payment_percentage": null,
+        "milestone_based": true,
+        "payment_timeline_days": null,
+        "retention_percentage": 10
+      },
+      "penalties": {
+        "liquidated_damages_percentage": 0.5,
+        "max_ld_percentage": 5,
+        "delay_penalty_per_day": null,
+        "termination_clause": true
+      },
+      "price_variation": {
+        "allowed": false,
+        "escalation_clause": null
+      },
+      "risk_clauses": {
+        "forfeiture_of_emd": true,
+        "blacklisting_clause": null,
+        "indemnity_required": true,
+        "limitation_of_liability": true
+      }
+    }
+  },
+  "eligibility": {
+    "eligibilityCriteria": {
+      "financial": {
+        "min_turnover": {
+          "amount": null,
+          "currency": null
+        },
+        "min_net_worth": null
+      },
+      "technical": {
+        "min_years_experience": null,
+        "required_equipment": [],
+        "min_team_size": null
+      },
+      "legal": {
+        "entity_type": null,
+        "no_outstanding_lawsuits": true
+      },
+      "experience": {
+        "projects_completed": null,
+        "relevant_projects": []
+      },
+      "certifications": [
+        "PAN Registration",
+        "NSIC Registration",
+        "MSME Registration",
+        "SC/ST MSME Certificate (if applicable)",
+        "GST Registration",
+        "GSTR 1 filing acknowledgement",
+        "GSTR 3B filing acknowledgement",
+        "MSME Classification Compliance Declaration (as per Gazette Notification dated 26 June 2020)"
+      ],
+      "geographic": {
+        "allowed_countries": [],
+        "project_location": null
+      }
+    }
+  },
+  "compliance": {
+    "compliance": {
+      "strict": [
+        "Contractor shall arrange for safety provisions as per relevant Safety Codes of C.P.W.D, Bureau of Indian Standards, Electricity Act/I.E. Rules, Mines Act, and other applicable acts, at their own expense.",
+        "Contractor shall observe and abide by all Owner's fire and safety regulations.",
+        "Contractor must rectify any fire damage to the work or Owner's property to the Owner's satisfaction.",
+        "Contractor shall comply with all relevant provisions of the Contract Labour Act, including wage rates, hours of work, employment conditions, documentation, and reporting to authorities.",
+        "Contractor shall indemnify the Corporation from any lapse in Contract Labour Act compliance for which the Government takes action.",
+        "Contractor shall obtain and maintain an insurance policy with a Nationalised Insurance Company to the Owner's satisfaction.",
+        "Contractor shall comply with all obligations and restrictions imposed by Labour Law or any other law affecting employer-employee relationships.",
+        "Contractor shall ensure all sub-contractors comply with all applicable Central, State, Municipal, and local laws, regulations, and requirements of government agencies.",
+        "Vendor shall comply with all provisions of the GST Act/Rules/requirements (e.g., providing tax invoices, timely tax payments, timely return filing) to enable HPCL to take Input Tax Credit.",
+        "Contractor shall comply with the provisions of the Employee's Provident Fund Act and the Family Pension Act as applicable and amended.",
+        "Contractor shall comply with the provisions of the Payment of Gratuity Act, 1972, as applicable and amended.",
+        "Contractor shall comply with the provisions of the Apprentices Act, 1961, and associated Rules and Orders, and shall be liable for any pecuniary liability due to violation.",
+        "Contractor shall comply with Model Rules for Labour Welfare for worker health protection and sanitary arrangements, at their own expense.",
+        "Contractor shall not use Owner-furnished or contractor-prepared documents (drawings, plans, specifications, etc.) for any other work and shall deliver them to the Owner upon contract completion.",
+        "Contractor shall maintain secrecy of documents/drawings, restrict access, and execute secrecy agreements with personnel having access.",
+        "Contractor shall not issue drawings/documents to other agencies/individuals without written approval from the Engineer-in-Charge/Site-in-Charge.",
+        "Bidders from restricted countries (sharing a land border with India, excluding specified exceptions) must be registered with DPIIT's Registration Committee and enclose the certificate in the Bid Form.",
+        "Bidder must provide GeM seller ID or declare intent to obtain and communicate it if successful.",
+        "Bidder must declare if they have been banned or delisted by any Government/Quasi Government agencies or PSUs, clearly mentioning it if applicable.",
+        "If registered as an MSE SC/ST entrepreneur, bidder must submit evidence.",
+        "Bidder must submit the original Power of Attorney and upload its scanned copy.",
+        "Bidder must declare that neither they nor any of their directors/proprietors, subsidiaries, affiliates, sister concerns, or controlled agencies are currently serving any banning orders from the Corporation or MOP NG.",
+        "Bidder must confirm they have reviewed the Holiday Listing Guidelines available on the HPCL website.",
+        "Contractor shall forthwith rectify, remove, or reconstruct any work, materials, or articles deemed bad, imperfect, or not to standard by the Engineer-in-Charge, at their own cost.",
+        "Contractor shall provide a first aid kit for electrical shock.",
+        "Contractor shall provide adequate CO2 type fire extinguishers as per EIC directions.",
+        "Contractor shall provide a minimum of 3 sand buckets duly filled with dry, moisture-free sand.",
+        "Contractor shall engage electricians with valid electrical licenses as per Indian Electricity Rules and submit licenses to the EIC.",
+        "Contractor shall obtain work permission from EIC for work at heights above 3 meters.",
+        "Contractor shall provide suitable platforms with scaffolding, constructed as per specification, including toe board and railing.",
+        "Contractor shall use BIS/ISI approved, good condition safety belts for work at heights.",
+        "Ladders shall be placed on secured and leveled surfaces.",
+        "Scaffolding shall be erected on rigid/firm/leveled surfaces only.",
+        "Contractor shall prominently display \"No Smoking\" notices.",
+        "Unfinished erected structures shall be properly tied up with guy ropes and critical nuts/bolts tightened during heavy winds.",
+        "Contractor shall provide training on safe practices to workmen.",
+        "Contractor shall comply with all obligations imposed by the Employees State Insurance Act, 1948.",
+        "Contractor shall defend, indemnify, and hold Owner harmless from liability/penalty arising from violations of the ESI Act by Contractor or sub-contractors.",
+        "Contractor shall file Declaration forms and all other required forms with the ESI Corporation for eligible employees.",
+        "Contractor shall deduct employee's ESI contribution from wages as per the Act and affix contribution cards.",
+        "Contractor shall comply with the Minimum Wages Act applicable to the work site for payment of wages to own and sub-contractor's employees.",
+        "Contractor shall advise all employees and sub-contractor employees that their employment is solely with the Contractor for this contract and does not lead to employment with the Owner.",
+        "Contractor shall comply with and provide all required notices under government authorities, acts, state laws, regulations, or local authority by-laws relating to the works.",
+        "Contractor shall maintain first aid facilities for their employees and sub-contractors' employees.",
+        "Contractor shall arrange for ambulance service and treatment for all types of injuries.",
+        "Contractor shall furnish names and telephone numbers of emergency service providers to Owner before construction start and display them in the field office.",
+        "Contractor shall promptly report all industrial injuries to the Owner and furnish a copy of the report for injuries requiring a physician's attention.",
+        "Contractor shall watch for overhead or nearby electrical lines before commencing erection and advise HPCL if corrective action is needed, and indemnify HPCL for all safety/mishap liabilities.",
+        "Bidders must refer to the Vulnerability Atlas of India for multi-hazard risk assessment and incorporate relevant hazard proneness (seismic zone, wind velocity, flood areas, thunderstorm history, cyclonic storms) into project planning and design."
+      ],
+      "relaxed": [
+        "The area below working at height should be cordoned off.",
+        "Ropes used should be in good condition, adequate strength, and free of defects.",
+        "Vendor should arrange road permits for works contract.",
+        "If registered as MSE under MSMED Act, 2006, upload a notarized copy of the MSE Registration Certificate."
+      ]
+    }
+  }
+}

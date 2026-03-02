@@ -1,0 +1,236 @@
+{
+  "file_name": "Tender_document_2.pdf",
+  "scope": {
+    "SCOPE": {
+      "version": "1.0",
+      "document_id": "__DOCUMENT_ID__",
+      "industry": {
+        "domain": "Building Construction",
+        "category": "Office Building Construction",
+        "description": "This tender encompasses the comprehensive construction of a regional administrative office building, including its interior laboratory works, electrical, fire fighting, HVAC, sanitary, and plumbing systems, as well as external site development such as compound walls, landscaping, and road approaches."
+      },
+      "scope_vectors": {
+        "activities": [
+          "administrative_building_construction",
+          "laboratory_interior_works",
+          "electrical_system_installation",
+          "fire_fighting_system_installation",
+          "hvac_system_installation",
+          "sanitary_system_installation",
+          "plumbing_system_installation",
+          "compound_wall_construction",
+          "landscape_development",
+          "road_approach_construction",
+          "gutter_diversion",
+          "site_survey",
+          "temporary_works_provision",
+          "design_and_drawing_preparation",
+          "drawing_submission",
+          "design_approval_management",
+          "mockup_preparation",
+          "material_procurement",
+          "material_approval",
+          "equipment_supply",
+          "equipment_erection",
+          "system_testing",
+          "system_commissioning",
+          "licensing_compliance",
+          "statutory_compliance",
+          "safety_compliance",
+          "quality_assurance_plan_preparation",
+          "quality_assurance_implementation",
+          "method_statement_submission",
+          "progress_documentation_submission",
+          "as_built_drawing_preparation_and_submission",
+          "warranty_documentation_provision",
+          "manual_provision",
+          "training_provision",
+          "system_handover",
+          "project_schedule_preparation",
+          "electrical_supply_document_preparation",
+          "electric_load_obtainment",
+          "lt_ht_line_shifting",
+          "electrical_inspection_and_approval",
+          "completion_certificate_obtainment",
+          "earth_resistance_testing",
+          "lan_networking_installation",
+          "utility_protection",
+          "public_utility_management",
+          "quality_control",
+          "inventory_submission",
+          "worker_ppe_provision"
+        ]
+      }
+    }
+  },
+  "commercial": {
+    "commercialTerms": {
+      "emd": {
+        "required": true,
+        "amount": 300000,
+        "currency": "INR",
+        "form": "NEFT/RTGS/DD/FDR or payment gateway mode"
+      },
+      "performance_security": {
+        "required": true,
+        "percentage": 2,
+        "amount": null,
+        "currency": null
+      },
+      "payment_terms": {
+        "advance_payment_percentage": 0,
+        "milestone_based": true,
+        "payment_timeline_days": 15,
+        "retention_percentage": null
+      },
+      "penalties": {
+        "liquidated_damages_percentage": 0.5,
+        "max_ld_percentage": 5,
+        "delay_penalty_per_day": null,
+        "termination_clause": true
+      },
+      "price_variation": {
+        "allowed": false,
+        "escalation_clause": null
+      },
+      "risk_clauses": {
+        "forfeiture_of_emd": true,
+        "blacklisting_clause": null,
+        "indemnity_required": null,
+        "limitation_of_liability": null
+      }
+    }
+  },
+  "eligibility": {
+    "eligibilityCriteria": {
+      "financial": {
+        "min_turnover": {
+          "amount": 35900000,
+          "currency": "Rs."
+        },
+        "min_net_worth": null
+      },
+      "technical": {
+        "min_years_experience": null,
+        "required_equipment": [
+          "Concrete Mixer With Weigh Batcher: Two Nos. (Owned)",
+          "Concrete Needle Vibrator (Diesel Type/ Elec. Type): Two Nos. (Owned)",
+          "Sand Screening (Sieving) washing machine: One No. (Owned)",
+          "Compression Testing Machine: One No. (Owned)",
+          "Steel Centering: 1000 Sqm. (Owned)",
+          "Water Tanker 5000 lit. capacity: One No. (Owned)"
+        ],
+        "min_team_size": null
+      },
+      "legal": {
+        "entity_type": "Partnership Firm, Joint Stock Company (Joint Venture not allowed)",
+        "no_outstanding_lawsuits": null
+      },
+      "experience": {
+        "projects_completed": 1,
+        "relevant_projects": [
+          "Similar work (civil, water supply, sanitary, Electrical, IT, fire fighting , HVAC work) with value not less than 18000000 Rs.",
+          "Executed ANTI TERMITE TREATMENT quantities",
+          "Executed R. C. C. M-25 FOR FOUNDATION , COLUMNS , BEAMS , SLABS , CHAJJS ETC. quantities",
+          "Executed TMT STEEL REINFORCEMENT quantities",
+          "Executed BB /AUTOCLAVED AREACLAVED BRICK MASONARY WORK quantities",
+          "Executed 12 MM / 20MM THICK PLASTER / 6MM PLASTER quantities",
+          "Executed SAND FACED PLASTER (EXTERNAL) quantities"
+        ]
+      },
+      "certifications": [
+        "Registered with PWD, CPWD OR EQUIVALENT GOVERNMENT BODIES IN APPROPRIATE CLASS",
+        "Valid Registration Certificate under Goods and Services Tax Act",
+        "Valid Professional Tax Registration Certificate (PTR and PTE) in Maharashtra"
+      ],
+      "geographic": {
+        "allowed_countries": [],
+        "project_location": null
+      }
+    }
+  },
+  "compliance": {
+    "compliance": {
+      "strict": [
+        "Comply with all applicable Acts, Rules, and Regulations, including Electricity Act 2003, Central Electricity Authority (CEA) Regulations (Safety and Electric Supply 2010, Technical Standards 2010, Safety Requirements 2011), Energy Conservation Act, ECBC, ECBC Rules, Maharashtra Fire Prevention and Life Safety Measures Act 2006/Rules 2009, The Maharashtra Lifts Act 1939, Bombay Lift Rules 1958, Apprentices Act 1961, and Contract Labour (Regulation and Abolition) Act 1970.",
+        "Execute work strictly in accordance with approved detailed drawings, item descriptions in Schedule-C, and detailed specifications in the Standard Specification Book of the Public Work Department (Electrical), Government of Maharashtra, M.O.S.T. for Bridge and Road Works (5th Revision, 2013), and PWD Specifications for CSR items.",
+        "Adhere rigidly to stipulated specifications without relaxation, following the latest amended versions of Bureau of Indian Standards (BIS), International Electro-Technical Commission (IEC), National Electrical Code (NEC 2011), National Building Code (NBC 2016), ISHRAE / ASHRAE, and Maharashtra Pollution Control Board (MPCB) standards/norms.",
+        "If quoted specification numbers/pages are not pertinent, execute work according to the correct relevant specifications from the standard specification book, considering item description, scope, and spirit of the work.",
+        "Work must be executed by an agency holding a valid license in the respective category.",
+        "Prepare a detailed bar chart showing all activities and their correlation with civil work activities before commencing work.",
+        "Contractor is solely responsible for obtaining electrical supply for construction purposes.",
+        "Submit actual working/shop drawings to PMC/CLIENT for prior approval before commencing work.",
+        "Report any design discrepancies with Statutory Provisions, Standards, or Norms during the pre-bid meeting, or communicate and resolve them in advance during execution to avoid delays.",
+        "Prepare mockups if requested by PMC/CLIENT.",
+        "Observe and comply with all safety norms during execution.",
+        "Provide Personal Protective Equipment (PPE) to workers on site and strictly ensure its use.",
+        "Use only materials from the approved list and ensure they are ISI marked; non-ISI material shall not be used.",
+        "Submit Manufacturer's Data Sheets for materials to PMC/CLIENT for approval before procurement.",
+        "Use only the best materials approved by the Member Secretary, MPCB or his authorized representative before starting work.",
+        "Use materials in the presence of an MPCB representative.",
+        "Do not remove materials from the work site.",
+        "Contractor and supervisory staff must be well conversant with all applicable provisions (Acts, Rules, Regulations, Standards, Norms, Specifications, Guidelines).",
+        "Get portions of work to be concealed checked by PMC/CLIENT prior to concealment and submit photographs/video clips if required.",
+        "Prepare record drawings of concealed work and get them countersigned by PMC/CLIENT.",
+        "Maintain a 30 cm distance between power and data cables for computer LAN networking.",
+        "Data and voice cables shall not run in power conduits.",
+        "Ensure certification for computer LAN networking compliance (30cm distance, separate conduits) is provided by PMC.",
+        "Incorporate factors like furniture placement for additional cable length (Data, Voice, Power, Visual (TV)) at prescribed locations.",
+        "Switchboards must not protrude from the wall or be excessively recessed.",
+        "Earth resistance readings must be within prescribed limits (1 ohm limit) and ensure a minimum distance of 3 meters between two earth pits.",
+        "Provide continuous 2 runs of earthing from the pit to the top floor, and connect all DBs and panels to earthing strips/wire as specified.",
+        "Prepare electrical panels considering all safety norms and manufacture them according to the Single Line Diagram (SLD).",
+        "Connect all wires and cables using lugs and glands appropriate for their sizes at termination points.",
+        "Erect all street light poles plumb and ensure their proper alignment.",
+        "Cover all underground LT cables with half-round cement pipes for their entire length.",
+        "Ensure additional cable runs are properly managed to prevent damage.",
+        "Provide danger boards, rubber matting, and fire extinguishers at substations, floor power ducts, and pump rooms.",
+        "Ensure specified quality of work, including necessary surveys and temporary works.",
+        "Prepare and obtain approval for a Quality Assurance Plan from the Engineer-in-charge within one month of the work order date.",
+        "Submit an organization chart of technical personnel (including qualifications, job descriptions, reporting/supervising/inspecting/approving functions) and a list of tools, equipment, machinery, and instruments proposed for construction/testing/monitoring.",
+        "Modify/supplement the organization chart and equipment list as directed by the Engineer-in-charge, and deploy personnel and equipment as per the approved chart/list.",
+        "Submit written method statements detailing work execution proposals according to specifications and obtain Engineer-in-charge approval.",
+        "Document work quality through certificates, records, checklists, and logbooks of results, and compile, continuously update, and supplement these records from the beginning of the work.",
+        "Construct a shed at the work site for storing controlled and valuable materials.",
+        "Make own arrangements for water required for any purpose on the work.",
+        "Inform the Engineer-in-charge in writing with sufficient notice when any work portion is ready for inspection.",
+        "Obtain a written completion certificate from the Engineer-in-charge for work to be considered complete.",
+        "Rectify alterations, modifications, or reconstruction at contractor's cost if required by the Engineer-in-charge to issue a completion certificate.",
+        "Provide necessary ladders and arrangements for proper inspection of all work parts at contractor's cost.",
+        "Clean the site of all debris and remove all unused materials (not supplied by MPCB), plant, machinery, and equipment within one month of work completion.",
+        "Report accidents involving serious injury, damage to human life, or death to the Engineer-in-charge and the Commissioner of workmen's compensation within 24 hours.",
+        "Do not remove any constructional plant from the site without written consent from the Engineer-in-charge (except for specific purposes like moving or repairs).",
+        "Perform concreting using a ready-mix batch type concrete mixer (diesel or electric, min. 200 liters, with automatic water measuring system and integral weigher (hydraulic or pneumatic type)).",
+        "Provide documentation for guarantees, warranties, manuals, troubleshooting charts, and training to maintenance staff.",
+        "Provide record/as-built drawings and inventory.",
+        "Hand over a fully functional electrical installation.",
+        "Ensure height and location of switchboards comply with standard norms.",
+        "Use modular type switchboard accessories.",
+        "Provide a separate neutral from the Distribution Board (DB) for each circuit.",
+        "Ensure neutral wire size complies with IEC standards.",
+        "Observe limits of wattage and number of points for each circuit.",
+        "Mark each circuit on both the Distribution Board (DB) and the switchboard.",
+        "Install all Distribution Boards (DBs) in an accessible position.",
+        "Mandatorily use Residual Current Circuit Breakers (RCCBs).",
+        "Ensure electrical panels have at least 1 meter clear space in front.",
+        "Obtain approval for General Arrangement (GA) drawings of electrical panels prior to fabrication.",
+        "Ensure all wiring connected to emergency/standby supply is distinct.",
+        "Install UPS/Inverter batteries in a segregated and well-ventilated area/space.",
+        "Earthing must follow IS 3043.",
+        "Ensure earth wire size is not less than 1.5mm² copper.",
+        "Provide adequate watering arrangement for earth pits.",
+        "Ensure each earth electrode has a test terminal in an accessible position.",
+        "Use additional concrete or improved grade for foundations of lighting poles, depending on strata.",
+        "Earth each lighting pole and provide each circuit with an RCCB.",
+        "Earth LED lighting fixtures.",
+        "Ensure underground cabling complies with IS1255 and is mechanically protected.",
+        "Do not submit any false/fraudulent papers or information in Envelope No.1 of the bid document, or any false information/bills/proof of testing during or after the contract period, as this will lead to liability under the Indian Penal Code (IPC).",
+        "Submit an undertaking in Annexure-III regarding non-submission of false/fraudulent information.",
+        "Indemnify the Government against all actions, suits, claims, demands, loss, or damage arising from the contractor's execution of the work or in connection with the contract."
+      ],
+      "relaxed": [
+        "Obtain approval for forms used for quality documentation from the Engineer-in-charge."
+      ]
+    }
+  }
+}

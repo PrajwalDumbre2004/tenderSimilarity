@@ -1,0 +1,129 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# =========================
+# Virtual Environments
+# =========================
+venv/
+env/
+ENV/
+.venv/
+.python-version
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.*
+*.env
+*.key
+*.pem
+secrets.json
+config.local.yaml
+config.local.yml
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+wandb/
+mlruns/
+tensorboard/
+events.out.tfevents.*
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# =========================
+# Caches
+# =========================
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+coverage/
+htmlcov/
+
+# =========================
+# Model Artifacts
+# =========================
+models/
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.onnx
+*.ckpt
+*.safetensors
+
+# HuggingFace cache
+.huggingface/
+hf_cache/
+transformers_cache/
+
+# =========================
+# Data Files
+# =========================
+data/
+datasets/
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.h5
+*.hdf5
+
+# Large files
+*.zip
+*.tar
+*.gz
+*.bz2
+*.7z
+
+# =========================
+# Docker
+# =========================
+*.pid
+*.seed
+*.pid.lock
+docker-compose.override.yml
+
+# =========================
+# Testing
+# =========================
+.coverage
+.tox/
+.nox/
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db

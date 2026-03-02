@@ -1,0 +1,209 @@
+{
+  "file_name": "tender_sample_1.pdf",
+  "scope": {
+    "SCOPE": {
+      "version": "1.0",
+      "document_id": "__DOCUMENT_ID__",
+      "industry": {
+        "domain": "Infrastructure",
+        "category": "Civil Construction",
+        "description": "This tender outlines the general conditions of contract for the execution of civil construction works, including site preparation, utility management, structural protection, quality control, and overall project management and compliance."
+      },
+      "scope_vectors": {
+        "activities": [
+          "work_execution",
+          "project_management",
+          "site_supervision",
+          "site_assessment",
+          "local_condition_analysis",
+          "risk_assessment",
+          "site_clearing",
+          "drainage_system_cleaning",
+          "waste_disposal",
+          "existing_structure_protection",
+          "damage_rectification",
+          "public_utility_management",
+          "labor_provision",
+          "material_supply",
+          "tool_provision",
+          "plant_provision",
+          "equipment_deployment",
+          "equipment_maintenance",
+          "spare_parts_management",
+          "safety_management",
+          "drawing_specification_compliance",
+          "scope_change_incorporation",
+          "work_maintenance",
+          "regulatory_approval_obtainment",
+          "temporary_work_approval_obtainment",
+          "document_submission",
+          "quality_reporting",
+          "quality_control_procedure_adherence",
+          "quality_document_development",
+          "material_testing",
+          "temporary_facility_setup",
+          "contract_coordination_procedure_development",
+          "meeting_participation",
+          "stakeholder_cooperation",
+          "anti_termite_treatment",
+          "waterproofing_treatment",
+          "site_office_provision",
+          "storage_provision",
+          "security_provision",
+          "site_lighting_provision",
+          "labor_health_sanitation_provision",
+          "insurance_procurement",
+          "labor_law_compliance",
+          "project_scheduling",
+          "structural_plan_provision",
+          "work_measurement",
+          "as_built_drawing_submission",
+          "final_billing",
+          "completion_certificate_submission"
+        ]
+      }
+    }
+  },
+  "commercial": {
+    "commercialTerms": {
+      "emd": {
+        "required": true,
+        "amount": null,
+        "currency": null,
+        "form": "Bank Guarantee, Demand Draft"
+      },
+      "performance_security": {
+        "required": true,
+        "percentage": 5,
+        "amount": null,
+        "currency": null
+      },
+      "payment_terms": {
+        "advance_payment_percentage": null,
+        "milestone_based": null,
+        "payment_timeline_days": null,
+        "retention_percentage": 5
+      },
+      "penalties": {
+        "liquidated_damages_percentage": null,
+        "max_ld_percentage": null,
+        "delay_penalty_per_day": null,
+        "termination_clause": null
+      },
+      "price_variation": {
+        "allowed": false,
+        "escalation_clause": null
+      },
+      "risk_clauses": {
+        "forfeiture_of_emd": true,
+        "blacklisting_clause": true,
+        "indemnity_required": null,
+        "limitation_of_liability": null
+      }
+    }
+  },
+  "eligibility": {
+    "eligibilityCriteria": {
+      "financial": {
+        "min_turnover": {
+          "amount": null,
+          "currency": null
+        },
+        "min_net_worth": null
+      },
+      "technical": {
+        "min_years_experience": null,
+        "required_equipment": [],
+        "min_team_size": null
+      },
+      "legal": {
+        "entity_type": [
+          "Sole Proprietorship",
+          "Partnership",
+          "Company",
+          "Limited company",
+          "Undertaking",
+          "Joint venture"
+        ],
+        "no_outstanding_lawsuits": false
+      },
+      "experience": {
+        "projects_completed": null,
+        "relevant_projects": [
+          "similar works"
+        ]
+      },
+      "certifications": [
+        "PF Registration",
+        "PAN Card",
+        "GST Registration Certificate",
+        "Sales Tax Registration",
+        "CPWD Registration",
+        "State PWD Registration",
+        "MES Registration",
+        "Public Sector Undertakings Registration"
+      ],
+      "geographic": {
+        "allowed_countries": [],
+        "project_location": null
+      }
+    }
+  },
+  "compliance": {
+    "compliance": {
+      "strict": [
+        "Maintain insurance for all employees as required by the Workmen’s Compensation Act, 1923, from an Approved Insurance Company.",
+        "Produce insurance policies and current premium receipts upon EPI's request for Workmen's Compensation and Third Party Insurance.",
+        "Obtain Third Party Insurance cover for 5% of Contract Value from an Approved Insurance Company against damage, injury, or loss to any person or property arising from works.",
+        "Failure to obtain required insurance within one month from work commencement will result in withholding running account payments.",
+        "Indemnify EPI against all claims and proceedings for infringement of patent rights, design, trademark, or other protected rights related to construction plant, machine, work, or material used.",
+        "Indemnify EPI and Owner against all claims for compensation under the Workmen’s Compensation Act, 1923, or any other applicable law for employed workmen.",
+        "Obtain and maintain a valid license under the Contract Labour (Regulation & Abolition) Act 1970 and Central Rules 1971 until work completion, including the defect liability period.",
+        "Abide by the Child Labour (Prohibition and Regulation) Act 1986.",
+        "Provide safety measures and welfare facilities (e.g., canteens, first-aid, ambulance, housing) at the construction work as per the Building and Other Construction Workers (Regulation of Employment and Conditions of Service) Act.",
+        "Obtain a registration certificate from the Registering Officer as per the Building and Other Construction Workers (Regulation of Employment and Conditions of Service) Act.",
+        "Be responsible for labour welfare and arranging all necessary labour licenses, permits, and clearances for the project.",
+        "Comply with all requirements of existing and future labour enactments, rules, regulations, notifications, and bye-laws of State/Central Government or local authorities.",
+        "Maintain all labour-related records as per statutory requirements and rules and produce them upon demand.",
+        "Indemnify the Employer against any action taken due to the Contractor's contravention of labour laws/rules/regulations.",
+        "Make payments to all employees, workers, and sub-Contractors and ensure compliance with labour laws.",
+        "Submit proof of having a valid EPF registration certificate.",
+        "Be liable to pay cess levied under the Building and Other Construction Workers Welfare Cess Act, 1996.",
+        "Strictly abide by all provisions of laws, regulations, and bye-laws relating to works made by any local authority or utility agencies.",
+        "Comply with all provisions of the Minimum Wages Act, 1948, and Contract Labour Act (R&A) 1970.",
+        "Submit a true statement to the Engineer-In-Charge by the 4th and 19th of every month detailing labour employed, working hours, wages paid, accidents, maternity benefits, and other required information.",
+        "Obtain a clearance certificate from the concerned Labour Officer for the refund of retention money.",
+        "Complete the works in a workmanlike manner to the satisfaction of the Client and EPI, maintaining high standards of quality and precision as per Tender Documents, Agreements, Terms & Conditions, Specifications, and Drawings.",
+        "Deploy sufficient plant and equipment of the required type and in good working condition for timely completion with required quality.",
+        "Ensure deployed equipment is not less than the minimum stipulated by the Client and as per schedule agreed with EPI.",
+        "Arrange for regular maintenance (preventive and breakdown) and maintain a stock of essential spares at or near the site.",
+        "Do not remove equipment from the site without EPI's consent.",
+        "Deliver a detailed return to the Engineer, if required, showing staff and labour employed on site at prescribed intervals.",
+        "Submit all quality reports using the appended formats.",
+        "Follow the enclosed checklists for all construction activities.",
+        "Ensure filled-in quality formats are prepared in two copies and duly signed by representatives of Contractor and EPI.",
+        "Ensure the setting and nature of all temporary works (offices, huts, access roads) are subject to Engineer-In-Charge's approval.",
+        "Arrange all equipment, labour, and materials (cement, reinforcement, structural steel) required for enabling/temporary works.",
+        "Prepare and finalize a detailed contract coordination procedure in consultation with EPI within 15 days from the Letter of Intent.",
+        "Attend all meetings with EPI, Owners/Clients, or Consultants in India at the Contractor's cost, cooperating fully.",
+        "Do not deal directly with Clients/Owners or Consultants; all required dealings/correspondence shall be through EPI only.",
+        "Adopt a Quality Assurance Programme to control work/service activities in accordance with specifications.",
+        "Prepare and finalize the Quality Assurance Programme within 15 days from the Letter of Intent.",
+        "Ensure the Quality Assurance Programme covers: organization structure for QAP management, documentation control, material procurement/source inspection, site/process controls, control of non-conforming items/corrective actions, inspection/test procedures for site activities, inspection status indication/appraisal, records maintenance, handling/storage/delivery systems, and a quality plan.",
+        "Submit the tender in two separate sealed covers (ENVELOPE-1 and ENVELOPE-2).",
+        "ENVELOPE-1 shall contain Earnest Money Deposit, Letter of Undertaking for unconditional acceptance of tender conditions, Pre-Qualification Documents and Credentials, and Volume-I, Volume-II, and any Corrigendum/Addendum, duly filled, signed, and stamped on each page.",
+        "Ensure any cutting or overwriting on tender documents is signed and stamped by the person signing the Tender.",
+        "Carefully inspect and examine the site and surrounding area, satisfying oneself regarding ground nature, site conditions, utilities, access, and accommodation before submitting the tender.",
+        "Obtain all necessary information regarding risks, contingencies, and other circumstances influencing the tender.",
+        "Submit a Site Visit Declaration (Annexure –B).",
+        "If deciding not to visit the site, submit a self-declaration stating responsibility for all consequences.",
+        "Submit documentary evidence of a formally certified skilled workforce or a commitment to ensure all workers are skilled through Recognition of Prior Learning (RPL) within two months of work commencement.",
+        "Furnish Security Deposit/all Guarantees (if applicable) within the time specified in the letter of acceptance; failure will result in EMD forfeiture.",
+        "Deploy a Civil & Electrical Engineer (degree, 5 years experience in non-residential building works), a Billing and Quality Control Engineer (degree/diploma in Civil Engineering, 5 years experience), and sufficient Supervisors (5 years experience) for the work."
+      ],
+      "relaxed": [
+        "If any item is not covered by the appended Quality Checklist/Formats, develop a new format and submit it to the Engineer-In-Charge for approval and adoption."
+      ]
+    }
+  }
+}
