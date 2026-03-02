@@ -5,34 +5,48 @@
       "version": "1.0",
       "document_id": "__DOCUMENT_ID__",
       "industry": {
-        "domain": "Infrastructure",
+        "domain": "Industrial Facilities",
         "category": "Fire Protection Systems",
-        "description": "This tender is for the design, supply, installation, testing, and commissioning of Fire Fighting Systems for Shed-4 and an Admin Building at the Rohtak plant. The scope includes integration with existing systems, personnel training, and comprehensive warranty support."
+        "description": "This tender is for the design, supply, installation, testing, and commissioning of Fire Fighting Systems for Shed-4 and the Admin Building at the Rohtak plant. The scope includes providing necessary documentation, training, warranties, and adherence to relevant industry standards and codes."
       },
       "scope_vectors": {
         "activities": [
           "design_fire_fighting_systems",
-          "supply_fire_fighting_equipment",
+          "supply_fire_fighting_materials",
           "install_fire_fighting_systems",
           "test_fire_fighting_systems",
           "commission_fire_fighting_systems",
-          "provide_operator_training",
-          "provide_maintenance_training",
-          "provide_warranty",
-          "repair_defective_parts",
-          "replace_defective_parts",
-          "ensure_compliance_to_standards",
-          "submit_technical_documentation",
-          "conduct_pre_dispatch_inspection",
-          "integrate_with_existing_systems",
-          "perform_civil_works",
-          "apply_anticorrosive_treatment",
-          "perform_surface_painting",
-          "repair_building_damages",
-          "material_scrap_accounting",
-          "material_rejection_management",
-          "arrange_client_site_visits",
-          "provide_material_insurance"
+          "repair_defective_parts_under_warranty",
+          "replace_defective_parts_under_warranty",
+          "provide_technical_documentation",
+          "provide_operation_manuals",
+          "provide_maintenance_manuals",
+          "provide_repair_manuals",
+          "provide_schematic_drawings",
+          "provide_recommended_parts_list",
+          "perform_pre_dispatch_inspection",
+          "perform_pre_dispatch_testing",
+          "provide_system_operation_training",
+          "provide_system_maintenance_training",
+          "ascertain_site_material_quantities",
+          "guarantee_equipment_performance",
+          "guarantee_workmanship_quality",
+          "ensure_compliance_to_relevant_standards_and_codes",
+          "repair_building_damages_caused_by_installation",
+          "paint_equipment_and_pipework",
+          "perform_pipe_welding",
+          "perform_excavation_for_pipe_laying",
+          "install_pipe_supports_and_frames",
+          "apply_anti_corrosive_pipe_treatment",
+          "refill_excavated_trenches",
+          "integrate_with_existing_fire_protection_systems",
+          "connect_to_centralized_fire_control_room",
+          "submit_test_certificates",
+          "submit_performance_bank_guarantee",
+          "manage_and_return_generated_scrap",
+          "manage_process_loss_and_rejections",
+          "arrange_transit_and_site_insurance",
+          "manufacture_system_fittings"
         ]
       }
     }
@@ -43,7 +57,7 @@
         "required": false,
         "amount": 0,
         "currency": null,
-        "form": "Online or Bank Guarantee (BG)"
+        "form": null
       },
       "performance_security": {
         "required": true,
@@ -64,14 +78,14 @@
         "termination_clause": true
       },
       "price_variation": {
-        "allowed": true,
+        "allowed": null,
         "escalation_clause": null
       },
       "risk_clauses": {
         "forfeiture_of_emd": null,
         "blacklisting_clause": true,
         "indemnity_required": null,
-        "limitation_of_liability": true
+        "limitation_of_liability": null
       }
     }
   },
@@ -90,23 +104,38 @@
         "min_team_size": null
       },
       "legal": {
-        "entity_type": "Original Equipment Manufacturer (OEM), Lead Consortium Partner, or authorized bidder",
+        "entity_type": [
+          "Bidder (sole)",
+          "Lead Consortium Partner",
+          "Original Equipment Manufacturer (OEM)",
+          "Central PSU",
+          "Government Department",
+          "Micro & Small Enterprise (MSE)"
+        ],
         "no_outstanding_lawsuits": null
       },
       "experience": {
         "projects_completed": 2,
         "relevant_projects": [
-          "supply and commissioning of similar type of works and same or higher capacity, each with a minimum project value of 832000 INR, completed within the last 5 years"
+          "Supplied and commissioned at least 2 similar type of works, of same or higher capacity, with a minimum project value of 832000 INR, in the last 5 years."
         ]
       },
       "certifications": [
-        "PAN/ TAN/TIN/GST registration",
-        "Agency authorized by Controller of Certifying Authority (CCA), Govt of India"
+        "Certificate of Incorporation (for Bidder (sole)/Lead Consortium Partner/OEM)",
+        "Certificate of Registration by Registrar of Firms (for Bidder (sole)/Lead Consortium Partner/OEM)",
+        "GST Registration in case of proprietary firms (for Bidder (sole)/Lead Consortium Partner/OEM)",
+        "Relevant Registration/Incorporation Certificate issued by Concerned State authorities (in case of Foreign Firms with proof of address)",
+        "Proper authorization certificate (for Bidders other than OEM)",
+        "PAN registration",
+        "TAN registration",
+        "TIN registration",
+        "GST registration",
+        "Authorization by Controller of Certifying Authority (CCA), Govt of India",
+        "DIC/NSIC/KVIC/Udyog Aadhar Memorandum (UAM) issued by MoMSME registration (for MSEs)",
+        "Certificate from statutory auditor or cost auditor (in case of companies) or practicing cost accountant or practicing charted accountant (in respect of suppliers other than companies) giving the percentage of local content (if procurement value > 10 Crores for Class-I / Class-II local supplier)"
       ],
       "geographic": {
-        "allowed_countries": [
-          "Class-I Local Supplier (50% local content minimum) or Class-II Local Supplier (20-50% local content) as per Make in India order"
-        ],
+        "allowed_countries": [],
         "project_location": null
       }
     }
@@ -114,54 +143,42 @@
   "compliance": {
     "compliance": {
       "strict": [
-        "Payment shall be released only after filing of GSTR1 and GSTR3B, including availability of invoices in MIDHANI's GSTR2A.",
-        "Supply the material as per MIDHANI Tender Quantity and Specification without any deviation.",
-        "Specify Agree/Disagree for all Terms and Conditions of the GEM Tender Notice Inviting Tender (NIT).",
-        "Unconditionally accept all commercial terms & conditions.",
-        "Comply with all General Terms & Conditions (GTC) of the tender document.",
-        "Comply with the \"Make In India\" (MII) General Terms & Conditions (GTC) Clause No.19.",
-        "Class-I Local Suppliers and Class-II Local Suppliers must provide the tender reference number, date, and percentage of local content on company letterhead with an authorized sign and stamp, as per GTC 19(f).",
-        "Sign, stamp, and upload the Integrity Pact along with the Undertaking form, mentioning the tender reference number and date.",
-        "Specify the offer make and product specification in the bid.",
-        "Indicate the PO Address, GST Number, HSN & SAC Code (item wise), and applicable taxes and duties with their rate percentage.",
-        "The Tenderer’s offer must conform in all respects with the applicable specifications and terms and conditions. Any deviations must be clearly and explicitly stated at S.NO.15 only, along with reasons; deviations mentioned elsewhere will not be accepted.",
-        "Guarantee that the work done and any fittings designed, manufactured, supplied, or erected shall be as per prevailing relevant standards, codes, and statutory practices/stipulations.",
-        "Guarantee that equipment and workmanship are as specified in the tender schedule and, where not specifically mentioned, correspond to the best available grade and quality required for the application.",
-        "Provide a minimum guarantee/warranty for the systems for not less than 18 months from the date of dispatch or 12 months from the date of successful commissioning, whichever is earlier.",
-        "Promptly repair and/or replace all defective parts, components/fittings, and accessories free of cost within the Defect Liability Period upon written notification, providing a similar warranty on repaired/replaced parts.",
-        "Immediately replace defective goods/materials or parts on F.O.R destination basis, including payment of all taxes and duties at the Seller's expense.",
+        "The Tenderer’s offer must conform in all respects with the applicable specifications and terms and conditions. Any deviations must be clearly and explicitly stated at S.No.15, along with reasons.",
+        "The Tenderer shall furnish the Manufacturer’s Name & Address, Country of origin of goods, Delivery period, Mode of packing, Net weight and Gross weight, Technical Literature / Catalogue/Specifications, details of Shelf life (if applicable), Banker’s Name, Address & Details, a confirmation that the quoted price is the lowest export price and same as quoted to Government/favored customers, HSN Code for all items with applicable GST Rates, and TARIFF HEAD UNDER H. S. (HARMONISED SYSTEM) in their offer.",
+        "Unconditionally accept all commercial terms and conditions. Specify agreement or disagreement with all terms and conditions of the GEM Tender Notice Inviting Tender (NIT). Comply with all General Terms & Conditions (GTC) of the document, and acknowledge that any resulting order shall be governed by the General Terms and Conditions of Contract.",
+        "Comply with the 'Make In India' (MII) General Terms & Conditions (GTC) Clause No.19. Class-I and Class-II Local Suppliers must provide Tender Reference No., Date, and Percentage of Local Content on company letterhead with authorized sign and stamp. Bidders must also refer to www.dpiit.gov.in for the latest MII updates prior to responding to the tender.",
+        "Sign, stamp, and upload the Integrity Pact along with the Undertaking form, mentioning the tender reference number and date details, in the e-tender portal.",
         "Bidders other than the Original Equipment Manufacturer (OEM) must enclose a proper authorization certificate.",
-        "Provide 3 (three) sets of technical literature for operation, maintenance & repair, indicating all components with schematic drawings and part numbers, along with the offer.",
-        "Supply 3 (three) sets of instruction cum operation manuals and recommended parts lists along with the supply in the event of an order, and confirm this in the technical bid.",
-        "Test certificates and controllers shall be forwarded along with delivery of material.",
-        "Supply material within 60 days from the Purchase Order date, and complete installation and commissioning within 60 days from the site clearance date.",
+        "Supply the material as per MIDHANI Tender Quantity and Specification without any deviation. The equipment and workmanship must be as specified in the tender schedule, and where not specifically mentioned, correspond to the best available grade and quality for the application.",
+        "Guarantee that the work done and any fittings designed, manufactured, supplied, and erected shall be as per prevailing relevant standards, codes, and statutory practices/stipulations. Pipes must conform to IS 1239/3589 and anticorrosive treatment to IS 10221, using specified makes (JINDAL (HISSAR), TATA, PRAKASH).",
+        "The fire fighting system must be paneled/connected to the existing Fire Fighting systems in other sheds and to the centralized Fire control room.",
+        "Supply the material within 60 days from the date of Purchase Order and complete installation and commissioning within 60 days from the date of site clearance.",
         "Installation, testing, and commissioning of the equipment/fire protection system shall be carried out by competent engineers/technicians of the Tenderer at the work site.",
-        "Impart necessary training to Owner’s personnel in operating and maintaining the installed fire protection system after commissioning, without separate charge.",
-        "Arrange site visits if Midhani deputes engineers to installations to assess work done.",
-        "Submit an Indemnity Bond covering the value of free issue material as directed by the Purchaser.",
-        "Return generated scrap to MIDHANI with suitable material accounting challan wise.",
-        "Ensure process loss does not exceed 10% on generated scrap; otherwise, equivalent scrap cost for the exceeded quantity will be recovered.",
-        "Carry out processing as per Scope of Work; if material is rejected due to faulty workmanship, machining charges will not be paid, input raw material cost will be recovered, and rejected material must be returned to MIDHANI.",
-        "Take an Insurance Policy, covering all risks, for the value of material issued by Midhani during transit & lying at the successful tenderer's works.",
-        "Submit the Un-Priced Commercial Offer as a part of the techno-commercial bid, confirming compliance for listed items.",
-        "Prevent the use of counterfeit or suspect counterfeit materials/parts/components, including unlawful reproductions, substitutions, alterations, or misrepresentations of authenticity, grade, serial/heat/lot number, date code, performance characteristics, or test certificates/CoA.",
-        "Distributors shall only purchase raw materials/parts/components directly from original manufacturers.",
-        "Refrain from engaging in any illegal, unfair, deceptive trade practices, or unethical business practices.",
-        "Obtain any and all required permits, licenses, authorizations, and/or certificates in any jurisdiction or by any regulatory/administrative agency at supplier's expense.",
-        "Ensure employees are aware of their contribution to product/service conformity, product safety, and the importance of ethical behavior.",
-        "Refer to www.dpiit.gov.in for the latest updates on Public Procurement (Preference to Make in India) Order-2017 prior to responding to the tender.",
-        "The supplier is responsible for ensuring the equipment supplied conforms to correct specifications and is free from manufacturing and all other defects, even after pre-dispatch inspection.",
-        "Take care while handling and installing equipment to avoid damage to the building.",
-        "Repair all damages to the building caused during installation to restore its original condition upon completion of installation.",
-        "All metal work of supplied equipment (except detectors) shall be given a final coat of paint over primer after necessary treatment at the works before dispatch.",
-        "Set right or repaint all damages to painting during transport and installation to the entire satisfaction of the Engineer-in-Charge before handing over.",
-        "All questions, disputes, or differences arising under, out of, or in connection with the contract shall be subject to the exclusive jurisdiction of courts within the local limits of Hyderabad, India.",
-        "The offer should be complete in all respects.",
-        "Furnish Manufacturer’s Name & Address, Country of origin of goods, Delivery period, Mode of packing, Net weight and Gross weight, Technical Literature / Catalogue/Specifications, Details of Shelf life (if applicable), Banker’s Name, Address & Details, a confirmation that the price quoted is the lowest export price, HSN Code for all items quoted along with applicable GST Rates, and TARIFF HEAD UNDER H. S. (HARMONISED SYSTEM) in the offer.",
-        "If a Bank Guarantee (BG) is submitted in place of Security Deposit (SD), it must have a claim period of one year from its expiry date.",
-        "Maintain financial solvency to avoid bankruptcy or insolvency, or provide a guarantee for contract performance if a receiver/liquidator is appointed."
+        "After commissioning, impart necessary training to Owner’s personnel in operating and maintaining the installed fire protection system.",
+        "Ascertain the exact quantity required at site and supply and install accordingly.",
+        "Provide three sets of technical literature for operation, maintenance, and repair, indicating all components with schematic drawings and part numbers, along with the offer.",
+        "Supply three sets of instruction cum operation manual and recommended parts list along with the supply in the event of an order. The bidder must confirm this in the technical bid.",
+        "Forward test certificates and controllers along with delivery of material.",
+        "Systems must be under guarantee/warranty for a minimum period of not less than 18 months from the date of dispatch or 12 months from the date of successful commissioning, whichever is earlier.",
+        "Repair and/or replace all defective parts, components/fittings, accessories promptly and free of cost if notified in writing within the Defect Liability Period. Provide similar warranty on the parts repaired and/or replaced.",
+        "Immediately replace defective goods/materials or parts notified by Midhani on F.O.R destination basis, including payment of all taxes and duties at Seller's expense.",
+        "Payment shall be released only after filing of GSTR1 and GSTR3B, including availability of invoices in GSTR2A of MIDHANI.",
+        "Take care while handling and installing the equipment to avoid damage to the building. On completion of installation, arrange to repair all damages to the building caused during installation to bring it to the original condition.",
+        "Metal work of all equipment supplied (except detectors) shall be given the final coat of paint over the primer after necessary treatment at the works before dispatch. All damages to painting during transport and installation shall be set right or repainted to the entire satisfaction of the Engineer-in-Charge before handing over.",
+        "If MIDHANI provides raw material, submit an Indemnity Bond covering the value of free issue material as directed by the Purchaser.",
+        "If MIDHANI provides raw material, return generated scrap to MIDHANI with suitable material accounting challan wise.",
+        "If MIDHANI provides raw material, maintain process loss within a maximum of 10% on generated scrap.",
+        "If MIDHANI provides raw material, ensure processing is carried out as per Scope of Work to avoid rejection due to faulty workmanship.",
+        "If MIDHANI provides raw material, return rejected material to MIDHANI.",
+        "If MIDHANI provides raw material, take an Insurance Policy, covering all risks, for the value of material issued by Midhani during transit & lying at works.",
+        "Refrain from engaging in any illegal, unfair, deceptive trade practices, or unethical business practices. Obtain any and all required permits, licenses, authorizations, and/or certificates from any jurisdiction or regulatory agency at own expense.",
+        "Ensure employees are aware of their contribution to product/service conformity, product safety, and ethical behavior.",
+        "Purchase materials/components directly from original manufacturers (to avoid counterfeit or suspect materials)."
       ],
-      "relaxed": []
+      "relaxed": [
+        "Bidders should confirm each and every point clearly; deviations, if any, should be highlighted in the quotation.",
+        "The offer should be complete in all respects."
+      ]
     }
   }
 }

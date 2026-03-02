@@ -6,25 +6,27 @@
       "document_id": "__DOCUMENT_ID__",
       "industry": {
         "domain": "Energy",
-        "category": "Equipment Procurement & Installation",
-        "description": "This tender from Indian Oil Corporation (Marketing Division) is for the procurement, delivery, installation, inspection, testing, and commissioning of various equipment, goods, and materials. The scope includes transportation and unloading at specified terminal locations."
+        "category": "Equipment Supply and Installation",
+        "description": "This tender is for the supply, delivery, installation, inspection, testing, and commissioning of various equipment, goods, and materials, including related services like transportation and certification, for an Indian Oil Corporation Limited facility."
       },
       "scope_vectors": {
         "activities": [
-          "design",
-          "delivery",
-          "installation",
-          "inspection",
-          "testing",
-          "commissioning",
-          "transportation",
-          "unloading",
-          "material_procurement",
-          "supply_of_goods",
+          "equipment_design",
+          "raw_material_procurement",
+          "equipment_manufacturing",
+          "material_packing",
+          "goods_supply",
+          "material_delivery",
+          "material_transportation",
+          "unit_unloading",
+          "equipment_installation",
+          "equipment_inspection",
+          "equipment_testing",
+          "equipment_commissioning",
           "certification",
-          "work_execution",
-          "work_completion",
-          "adherence_to_specifications"
+          "technical_data_provision",
+          "drawing_provision",
+          "execute_work"
         ]
       }
     }
@@ -60,7 +62,7 @@
         "escalation_clause": true
       },
       "risk_clauses": {
-        "forfeiture_of_emd": true,
+        "forfeiture_of_emd": null,
         "blacklisting_clause": null,
         "indemnity_required": null,
         "limitation_of_liability": null
@@ -82,12 +84,7 @@
         "min_team_size": null
       },
       "legal": {
-        "entity_type": [
-          "Partnership",
-          "Proprietorship",
-          "Company",
-          "Joint Venture"
-        ],
+        "entity_type": null,
         "no_outstanding_lawsuits": true
       },
       "experience": {
@@ -95,9 +92,11 @@
         "relevant_projects": []
       },
       "certifications": [
-        "Udyam Registration Certificate",
+        "Udyam Registration Certificate (for MSE)",
         "PAN Card",
-        "GST Registration Certificate"
+        "GST Registration Certificate",
+        "Caste certificate (for SC/ST/Women MSE, if applicable)",
+        "Registration with Competent Authority (for bidders from countries sharing a land border with India)"
       ],
       "geographic": {
         "allowed_countries": [],
@@ -108,53 +107,53 @@
   "compliance": {
     "compliance": {
       "strict": [
-        "Comply with provisions of anti-competitive agreements and abuse of dominant position statutes.",
-        "Enclose caste certificate for SC/ST category as proof along with the Credential bid, if applicable, to be considered under SC/ST category.",
-        "Propose deviations, exceptions, clarifications, qualifications, and assumptions to bid documents, including price part terms & conditions, in the specified format (Annexure-5).",
-        "Include one of the required statements regarding bid conformity with data, specifications, and technical/commercial requirements.",
-        "Agree to and declare commitment to carry out work as per specifications and drawings by uploading Annexure-6.",
-        "Upload Annexure-A confirming acceptance of all tender terms & conditions.",
-        "Upload Annexure-B undertaking related to Insolvency & Bankruptcy Code, 2016.",
-        "Upload Annexure-C Declaration for Compliance Certificate Regarding Bidders from Countries Sharing Land Border with India.",
-        "Upload Annexure-D Undertaking and Declaration for Non-tampering of data.",
-        "Upload Annexure-E Declaration of Blacklisting / Holiday Listing.",
-        "Upload Annexure-F filled-up declaration forms.",
-        "Upload Annexure-G Undertaking for Business Transaction Status of Bidder.",
-        "Upload Annexure-H filled-up particulars of Bidder.",
-        "Upload Annexure-I Undertaking of No Multiple bidding.",
-        "Upload Annexure-J (Part-I & Part-II) Declaration and Undertaking on Purchase Preference (PP-MII) Policy.",
-        "Upload Annexure-K bid security declaration in lieu of EMD.",
-        "Submit Udyam Registration Certificate in Technical Bid, if applicable for MSE.",
-        "Tick the type of enterprise (Micro/Small) and upload relevant SC/ST/Women MSE certificate as per PPP-2012, if applicable, when submitting MSE certificate.",
-        "Upload Annexure-L confirmation on applicability of MSE.",
-        "Upload Annexure-3 Statement of Credentials for meeting Technical, Financial & Commercial Experience PQC.",
-        "Upload a copy of PAN Card along with Technical Bid.",
-        "Upload a copy of GST Registration No. along with Technical Bid.",
-        "Provide the Name and Address where the manufacturing unit is located.",
-        "Upload a letter detailing deviations, if any, as per the specified format (Format for Tenderer’s Exceptions/Deviations), or confirm 'Nil Deviation'.",
-        "Upload Power of Attorney/Board Resolution (as applicable) in favour of the tender signing authority.",
-        "Submit bank details as per Annexure-P.",
-        "Upload Annexure-Q Safety Declaration.",
-        "Upload a copy of the Partnership Deed along with Technical Bid, if applicable.",
-        "Comply with E-invoicing requirements for B2B transactions as per GST Law when raising invoices.",
-        "Ensure compliance with GST laws by mentioning OWNER's GSTIN in GST invoices and returns, uploading invoices in GSTR 1, paying tax liability, and filing returns to enable OWNER to avail tax credit.",
-        "Ensure debit notes are uploaded while filing Statutory returns as prescribed.",
-        "Deposit taxes to Government to avoid reimbursement liability to OWNER for GST charged in tax invoices/debit notes.",
-        "Sign and submit one copy of the Integrity Agreement along with the offer.",
-        "Declare that no previous transgressions related to anti-corruption occurred in the last 3 years from bid submission, and no such transgressions are pending conclusion; otherwise, disclose them.",
-        "Undertake commitments from all Subcontractors to conform with the Integrity Pact and ensure their adoption/conformity.",
-        "Be responsible for any violations of Integrity Pact principles by Sub-contractors/Sub-vendors.",
-        "Adhere to the Integrity Pact provisions throughout the Tender process and contract execution.",
-        "Take all necessary measures to prevent corruption, including not offering undue benefits, not entering into undisclosed agreements to restrict competitiveness or cartelize, and not committing offences under the Indian Penal Code (IPC) / Prevention of Corruption Act, 1988 (PC Act).",
-        "Comply with the provisions of applicable Labour Laws including State Migrant Workmen (Regulation of Employment and Conditions of Service) Act 1979, Contract Labour (Regulation and Abolition) Act 1970, Employees Compensation Act 1923, Employees State Insurance Act, and Provident Fund Act.",
-        "Furnish a certificate on the number of labourers employed to the Location-in-Charge.",
-        "Furnish the license under Contract Labour (R&A) Act 1970 to the Corporation’s representative, if applicable.",
-        "Keep proper records of attendance for labourers and provide copies of pay sheets to the nominated officer.",
-        "Ensure compliance with ESIC Act provisions, if applicable.",
-        "Commit to the elimination of child labour in all its forms as per the undertaking."
-      ],
-      "relaxed": [
-        "Bidder may raise queries for pre-bid meeting in the specified format (Annexure-5)."
+        "Bidders shall be bound by provisions against anti-competitive agreements and abuse of dominant position.",
+        "For SC/ST bidders under MSE, a caste certificate for individual members (Proprietorship) or relevant members (Partnership/Firm) must be enclosed as proof along with the Credential bid. Failure to submit will result in the bid not being treated under the SC/ST category.",
+        "Deviations, exceptions, clarifications, qualifications, or assumptions to bid documents must be proposed in the specified format, otherwise they will not be considered.",
+        "The bidder must include one of the specified statements regarding deviations in their bid.",
+        "The bidder must upload Annexure-6, confirming agreement to carry out work as per specifications and drawings.",
+        "The bidder must upload Annexure-A, confirming reading, understanding, and acceptance of all tender terms and conditions.",
+        "The bidder must fill and upload Annexure-B, undertaking related to Insolvency & Bankruptcy Code, 2016.",
+        "The bidder must fill and upload Annexure-C, declaration for compliance certificate regarding bidders from countries sharing a land border with India.",
+        "The bidder must fill and upload Annexure-D, undertaking and declaration for non-tampering of data.",
+        "The bidder must fill and upload Annexure-E, declaration of blacklisting / holiday listing.",
+        "The bidder must fill and upload Annexure-F, general declaration forms.",
+        "The bidder must fill and upload Annexure-G, undertaking for business transaction status.",
+        "The bidder must fill and upload Annexure-H, particulars of the bidder.",
+        "The bidder must fill and upload Annexure-I, undertaking of no multiple bidding.",
+        "The bidder must fill and upload Annexure-J (Part-I & Part-II), declaration and undertaking on Purchase Preference (PP-MII) Policy.",
+        "The bidder must submit a bid security declaration in lieu of EMD as per Annexure-K.",
+        "The bidder must submit a Udyam Registration Certificate in the Technical Bid.",
+        "If submitting an MSE certificate, the tenderer must tick the type of enterprise (Micro/Small).",
+        "If applicable, the tenderer must tick the category of MSE firm (SC/ST/Women) and upload relevant certificates as per PPP-2012.",
+        "The bidder must fill and upload Annexure-L, confirming the applicability of MSE.",
+        "The bidder must upload documents required for meeting Technical, Financial & Commercial Experience PQC along with Annexure-3 (Statement of Credentials).",
+        "The bidder must upload a copy of the PAN Card along with the Technical Bid.",
+        "The bidder must upload a copy of the GST Registration along with the Technical Bid.",
+        "The bidder/vendor who is required to comply with E-invoicing for B2B transactions as per GST Law shall ensure compliance with E-invoicing requirements. Payments to such bidders will be made only against proper e-invoices.",
+        "The bidder/contractor shall take all necessary steps (e.g., mention OWNER's GSTIN, upload invoices in GSTR1, pay tax liability, file returns) to comply with GST laws and enable the OWNER to avail tax credits.",
+        "The bidder/contractor must ensure that debit notes are uploaded while filing statutory returns.",
+        "The bidder/contractor would be liable to reimburse the OWNER for the GST value and other consequential implications if the bidder defaults in depositing taxes to the Government.",
+        "The bidder must declare that no previous transgressions occurred in the last 3 years with public/government organizations impinging on anti-corruption, or disclose any pending transgressions. Incorrect statements can lead to disqualification.",
+        "The principal contractor must ensure all subcontractors undertake a commitment conforming to the Integrity Pact and shall be responsible for any violations by them.",
+        "The bidder must submit the duly signed Integrity Pact along with the Tender. Failure to submit or violation of its provisions will lead to disqualification and summary rejection of the bid.",
+        "The bidder/contractor commits to take all measures necessary to prevent corruption.",
+        "The bidder/contractor will not offer, promise, or give any illegal material or other benefits to the owner's employees or third persons to gain advantage during the tender process or contract execution.",
+        "The bidder/contractor will not enter into undisclosed agreements with other bidders to restrict competitiveness or cartelize (e.g., regarding prices, specifications, certifications).",
+        "The bidder/contractor will not commit any offense under the Indian Penal Code (IPC) / Prevention of Corruption Act, 1988 (PC Act).",
+        "The contractors are bound by law to comply with various Labour Laws including State Migrant Workmen (Regulation of Employment and Conditions of Service) Act 1979, Contract Labour (Regulation and Abolition) Act 1970, Employees Compensation Act 1923, Employees State Insurance Act, and Provident Fund Act.",
+        "The contractors must furnish a certificate with regard to the number of labourers employed to the Location-in-Charge of the Corporation.",
+        "The contractors must furnish the license under Contract Labour (Regulation & Abolition) Act 1970 (if applicable) to the Corporation’s representative.",
+        "The contractors must keep proper records of attendance of labourers and provide a copy of the pay sheets to the officer nominated by the Corporation for supervision of wages.",
+        "The contractors must ensure compliance with the ESIC Act and rules, if applicable.",
+        "The contractors must indemnify the Corporation against all losses, damages, charges, expenses, penalties, suits, or proceedings arising from ESIC liabilities.",
+        "The bidder must provide the name and address of the manufacturing unit.",
+        "The bidder must upload Power of Attorney or Board Resolution (as applicable) in favour of the tender signing authority.",
+        "The bidder must submit bank details as per Annexure-P.",
+        "The bidder must upload Annexure-Q (Safety Declaration).",
+        "The bidder must upload a copy of the Partnership deed along with the Technical Bid, if applicable.",
+        "The Bank Guarantee for Earnest Money Deposit must be executed on non-judicial Stamp paper of appropriate value, follow the GeM Prescribed Format, have validity as prescribed in the tender NIT, and a physical copy must be submitted within the specified timelines.",
+        "The bidder must submit an undertaking on non-engagement of child labour, committing to its elimination in all forms."
       ]
     }
   }

@@ -447,6 +447,15 @@ class ClusterManagerDB:
             print(f"  LLM decision: {action} → {domain} / {category}")
             print(f"  Reasoning: {reasoning}")
 
+        # ── 3.5. Inject cluster_info into scope_data ─────────────────────────
+        scope_data["cluster_info"] = {
+            "domain": domain,
+            "category": category,
+            "action": action,
+            "reasoning": reasoning,
+            "placed_at": datetime.now().isoformat(),
+        }
+
         # ── 4. Insert into database ───────────────────────────────────────────
         conn = self._get_conn()
         try:
@@ -613,6 +622,28 @@ class ClusterManagerDB:
 
     # ── Utility: get a single document's scope_data ───────────────────────────
 
+    def get_document_cluster_info(self, filename: str) -> Optional[Dict[str, str]]:
+        """
+        Look up the domain and category for a document by its filename,
+        using the DB table joins (not the JSONB).  Returns a dict with
+        keys ``domain``, ``category``, or ``None`` if not found.
+        """
+        conn = self._get_conn()
+        with conn.cursor() as cur:
+            cur.execute(
+                """SELECT d.name AS domain, c.name AS category
+                   FROM documents doc
+                   JOIN categories c ON doc.category_id = c.id
+                   JOIN domains d    ON c.domain_id = d.id
+                   WHERE doc.filename = %s
+                   LIMIT 1""",
+                (filename,),
+            )
+            row = cur.fetchone()
+        if row:
+            return {"domain": row[0], "category": row[1]}
+        return None
+
     def get_document_data(self, filename: str) -> Optional[Dict[str, Any]]:
         """Return the stored scope_data JSON for a given filename, or None."""
         conn = self._get_conn()
@@ -659,6 +690,74 @@ class ClusterManagerDB:
                    ORDER BY doc.filename""",
                 (domain_name, category_name),
             )
+            return [dict(r) for r in cur.fetchall()]
+
+    def get_documents_in_domain(
+        self, domain_name: str, exclude_category: str = ""
+    ) -> List[Dict[str, Any]]:
+        """
+        Return all documents in a domain, optionally excluding one category.
+        Each row contains filename, document_name, category (name), and scope_data.
+        """
+        conn = self._get_conn()
+        with conn.cursor(cursor_factory=psycopg2.extras.RealDictCursor) as cur:
+            if exclude_category:
+                cur.execute(
+                    """SELECT doc.filename, doc.document_name,
+                              c.name AS category, doc.scope_data
+                       FROM documents doc
+                       JOIN categories c ON doc.category_id = c.id
+                       JOIN domains d    ON c.domain_id = d.id
+                       WHERE LOWER(d.name) = LOWER(%s)
+                         AND LOWER(c.name) != LOWER(%s)
+                       ORDER BY c.name, doc.filename""",
+                    (domain_name, exclude_category),
+                )
+            else:
+                cur.execute(
+                    """SELECT doc.filename, doc.document_name,
+                              c.name AS category, doc.scope_data
+                       FROM documents doc
+                       JOIN categories c ON doc.category_id = c.id
+                       JOIN domains d    ON c.domain_id = d.id
+                       WHERE LOWER(d.name) = LOWER(%s)
+                       ORDER BY c.name, doc.filename""",
+                    (domain_name,),
+                )
+            return [dict(r) for r in cur.fetchall()]
+
+    def get_all_documents_with_data(
+        self, exclude_domain: str = ""
+    ) -> List[Dict[str, Any]]:
+        """
+        Return every document in the DB with scope_data, optionally
+        excluding one domain.  Each row contains filename, document_name,
+        domain (name), category (name), and scope_data.
+        """
+        conn = self._get_conn()
+        with conn.cursor(cursor_factory=psycopg2.extras.RealDictCursor) as cur:
+            if exclude_domain:
+                cur.execute(
+                    """SELECT doc.filename, doc.document_name,
+                              d.name AS domain, c.name AS category,
+                              doc.scope_data
+                       FROM documents doc
+                       JOIN categories c ON doc.category_id = c.id
+                       JOIN domains d    ON c.domain_id = d.id
+                       WHERE LOWER(d.name) != LOWER(%s)
+                       ORDER BY d.name, c.name, doc.filename""",
+                    (exclude_domain,),
+                )
+            else:
+                cur.execute(
+                    """SELECT doc.filename, doc.document_name,
+                              d.name AS domain, c.name AS category,
+                              doc.scope_data
+                       FROM documents doc
+                       JOIN categories c ON doc.category_id = c.id
+                       JOIN domains d    ON c.domain_id = d.id
+                       ORDER BY d.name, c.name, doc.filename"""
+                )
             return [dict(r) for r in cur.fetchall()]
 
     # ── Utility: remove a document ────────────────────────────────────────────

@@ -918,10 +918,9 @@ class RAGScopeExtractor:
         print(f"  [{label} 2/2] Extracting with LLM …")
         context = self._prepare_context(chunks)
         full_prompt = f"""{extraction_prompt}
-
-## Retrieved Tender Chunks
-{context}
-"""
+        ## Retrieved Tender Chunks
+        {context}
+        """
         try:
             response = self.model.generate_content(full_prompt)
             response_text = response.text.strip()

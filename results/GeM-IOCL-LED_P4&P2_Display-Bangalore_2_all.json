@@ -5,18 +5,22 @@
       "version": "1.0",
       "document_id": "GEM/2025/B/5935660",
       "industry": {
-        "domain": "General",
-        "category": "Services",
-        "description": "This tender is for the procurement of undefined services through a custom bid functionality, with a contract duration of 1 year. It requires compliance with statutory regulations, service level agreements, and various terms and conditions for Indian Oil Corporation Limited."
+        "domain": "Energy",
+        "category": "Industrial Services",
+        "description": "This tender is for the procurement of undefined custom services for Indian Oil Corporation Limited, utilizing a project-based or lumpsum-based hiring model, with a strong emphasis on adherence to general terms, conditions, and various regulatory compliances."
       },
       "scope_vectors": {
         "activities": [
-          "provide_services",
+          "service_provision",
           "ensure_regulatory_compliance",
-          "adhere_to_service_level_agreements",
-          "comply_with_contractual_terms",
-          "prepare_and_submit_bid_documents",
-          "perform_contract_administration"
+          "ensure_statutory_compliance",
+          "comply_with_scope_of_work",
+          "comply_with_service_level_agreement",
+          "comply_with_technical_specifications",
+          "adhere_to_general_terms_and_conditions",
+          "comply_with_labour_laws",
+          "register_with_competent_authority",
+          "submit_compliance_undertaking"
         ]
       }
     }
@@ -81,9 +85,7 @@
         "projects_completed": null,
         "relevant_projects": []
       },
-      "certifications": [
-        "Registration with Competent Authority (for bidders from countries sharing a land border with India)"
-      ],
+      "certifications": [],
       "geographic": {
         "allowed_countries": [],
         "project_location": null
@@ -93,18 +95,20 @@
   "compliance": {
     "compliance": {
       "strict": [
-        "Ensure compliance with all applicable laws/acts/rules, including but not limited to Labour Laws (The Minimum Wages Act, 1948, The Payment of Wages Act, 1936, The Payment of Bonus Act, 1965, The Equal Remuneration Act, 1976, The Payment of Gratuity Act, 1972).",
-        "Bidders from a country sharing a land border with India must be registered with the Competent Authority to be eligible to bid and undertake compliance of this requirement.",
-        "The service proposed for procurement must comply with all Regulatory/Statutory requirements.",
-        "The service proposed for procurement must comply with the Scope of Work (SOW), Special Terms & Conditions (STC), and Service Level Agreement (SLA).",
-        "Bid offers must maintain a validity of 180 days from the bid end date.",
+        "Bidder must ensure that any Additional Terms and Conditions (ATC) clauses do not contravene GeM GTC Clause 4 (xiii)(h).",
+        "Ensure compliance with all applicable laws/acts/rules, including all Labour Laws (e.g., The Minimum Wages Act, The Payment of Wages Act, The Payment of Bonus Act, The Equal Remuneration Act, The Payment of Gratuity Act).",
+        "Comply with the General Terms and Conditions (GTC), bid conditions, and Service Level Agreement (SLA).",
+        "Bidders from countries sharing a land border with India must be registered with the Competent Authority to be eligible to bid.",
+        "Undertake compliance regarding registration with the Competent Authority if from a country sharing a land border with India, avoiding false declarations, as non-compliance will lead to contract termination and legal action.",
+        "Upload the mandatory Undertaking of Competent Authority for Custom Bid for Services, using the standard format document.",
+        "Service must comply with regulatory/statutory requirements.",
+        "Service must comply with Scope of Work (SOW), Special Terms and Conditions (STC), and Service Level Agreement (SLA).",
+        "EMD and Performance Security, if applicable, must be in favour of the specified Beneficiary.",
         "Comply with the Make in India (MII) policy.",
-        "Upload Additional Doc 1, Additional Doc 2, Additional Doc 3, and Additional Doc 4 as requested in the ATC.",
-        "Upload supporting documents to prove eligibility for exemption if seeking exemption from Experience/Turnover Criteria."
+        "Submit Additional Document 1, 2, 3, and 4 as requested in ATC.",
+        "Upload supporting documents to prove eligibility for exemption from Experience/Turnover Criteria if seeking such exemption."
       ],
-      "relaxed": [
-        "EMD and Performance security (ePBG) should be in favour of the Beneficiary, wherever applicable."
-      ]
+      "relaxed": []
     }
   }
 }

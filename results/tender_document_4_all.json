@@ -1,43 +1,38 @@
 {
-  "file_name": "tender_document_4.pdf",
+  "file_name": "Tender_document_4.pdf",
   "scope": {
     "SCOPE": {
       "version": "1.0",
       "document_id": "__DOCUMENT_ID__",
       "industry": {
-        "domain": "Government Procurement",
-        "category": "Goods and Incidental Services",
-        "description": "This tender outlines the procurement and supply of a diverse range of goods, including raw materials, consumables, machinery, and equipment. The scope also includes incidental services such as installation, commissioning, operator training, and various works activities, all while ensuring compliance with technical specifications, quality standards, and environmental regulations."
+        "domain": "Industrial",
+        "category": "Equipment & Materials Supply",
+        "description": "This tender outlines the procurement and supply of various goods, including capital goods, machinery, and industrial plant. It encompasses incidental services such as installation, commissioning, and training, ensuring compliance with technical specifications and quality assurance."
       },
       "scope_vectors": {
         "activities": [
-          "supply_of_goods",
-          "delivery_of_goods",
-          "provide_accessories",
-          "provide_mandatory_spares",
-          "provide_optional_spares",
-          "conformity_to_technical_specifications",
-          "quality_assurance",
-          "quality_control",
-          "inspection_services",
-          "testing_services",
-          "installation_services",
-          "commissioning_services",
+          "goods_supply",
+          "installation",
+          "commissioning",
           "operator_training",
-          "warranty_management",
+          "delivery_management",
+          "logistics_management",
+          "inspection",
+          "testing",
+          "quality_assurance",
+          "technical_specification_compliance",
+          "warranty_provision",
           "environmental_compliance",
           "energy_efficiency_compliance",
-          "logistics_management",
-          "defect_remediation",
-          "manufacturing_of_goods",
-          "fabrication_of_goods",
-          "repair_services",
-          "overhaul_services",
-          "renovation_services",
-          "decoration_services",
-          "erection_services",
-          "excavation_services",
-          "dredging_services"
+          "erection",
+          "excavation",
+          "repair",
+          "overhaul",
+          "renovation",
+          "fabrication",
+          "technology_transfer",
+          "license_provision",
+          "intellectual_property_provision"
         ]
       }
     }
@@ -57,8 +52,8 @@
         "currency": null
       },
       "payment_terms": {
-        "advance_payment_percentage": null,
-        "milestone_based": true,
+        "advance_payment_percentage": 0,
+        "milestone_based": null,
         "payment_timeline_days": null,
         "retention_percentage": null
       },
@@ -73,8 +68,8 @@
         "escalation_clause": true
       },
       "risk_clauses": {
-        "forfeiture_of_emd": true,
-        "blacklisting_clause": true,
+        "forfeiture_of_emd": null,
+        "blacklisting_clause": null,
         "indemnity_required": true,
         "limitation_of_liability": true
       }
@@ -95,22 +90,24 @@
         "min_team_size": null
       },
       "legal": {
-        "entity_type": "natural person, private entity, or public entity (State-owned enterprise or institution). Joint Venture/Consortium is not allowed unless explicitly permitted in TIS/AITB.",
-        "no_outstanding_lawsuits": "not insolvent, in receivership, bankrupt or being wound up, not have its affairs administered by a court or a judicial officer, not have its business activities suspended, and must not be the subject of legal proceedings for any of these reasons. Not declared ineligible/blacklisted/banned/debarred by the Procuring Organisation or its Ministry/Department or appropriate agencies of Government of India. Not convicted (within 3 years preceding the last date of bid submission) for offences involving moral turpitude in business dealings, Indian Penal Code offenses causing loss of life/limbs/property or endangering Public Health during public procurement, or suspected to be of doubtful loyalty to the Country or a National Security risk. GST rating on the GST portal/Govt. official website is not negative/blacklisted."
+        "entity_type": "Natural person, private entity, public entity (State-owned enterprise or institution), sole proprietorship firm, partnership firm, or company. Joint Venture/Consortium is not permitted unless explicitly stipulated. Bidder can be a direct manufacturer, authorized dealer, or agent of foreign principals.",
+        "no_outstanding_lawsuits": true
       },
       "experience": {
         "projects_completed": null,
         "relevant_projects": []
       },
       "certifications": [
-        "Firm Registration Certificate (Deed of Partnership for partnership firms, Notarized and certified copy of Registration for companies, Byelaws and registration certificate for societies)",
+        "MSME registration (Udhyam Registration Certificate)",
+        "Start-up entity status (as per DPIIT definition)",
+        "Local Supplier Status for Make in India policy (Class-I Local Supplier or Class-II Local Supplier)",
         "PAN registration",
         "GSTIN registration"
       ],
       "geographic": {
         "allowed_countries": [
-          "Bidders from countries sharing a land border with India (excluding those listed by MEA for credit/development projects) must be registered with the Registration Committee constituted by the Department for Promotion of Industry and Internal Trade (DPIIT).",
-          "Successful bidder shall not subcontract works or services/incidental goods to any contractor from such restricted countries unless such contractor is similarly registered with the Competent Authority."
+          "Bidders from countries sharing a land border with India are eligible only if registered with the Registration Committee constituted by the Department for Promotion of Industry and Internal Trade (DPIIT).",
+          "No countries whose bidders have been notified as ineligible on a reciprocal basis."
         ],
         "project_location": null
       }
@@ -119,40 +116,44 @@
   "compliance": {
     "compliance": {
       "strict": [
-        "Submit clause-by-clause compliance/deviation statements in chart form for Technical Specifications, Quality Assurance, Schedule of Requirements, and Terms & Conditions, with justification and supporting documents.",
-        "Submit confirmations and nil deviation statements when there are no deviations for Technical Specifications, Quality Assurance, Schedule of Requirements, and Terms & Conditions.",
-        "Ensure any deviations are listed only in the specified forms; deviations mentioned elsewhere will be null and void.",
-        "Upload Form 6 (Checklist for Bidders) to confirm compliance with all tender instructions.",
-        "Upload Form 2 (Schedule of Requirements - Compliance) as part of the Technical bid, filled with numbering and structure maintained as Section VI, including additional details.",
-        "Upload Form 3 (Technical Specifications and Quality Assurance - Compliance) as part of the Technical bid, highlighting deviations, and including copies of original test certificates from NABL/ILAC/Government lab and relevant technical documents (data, literature, drawings).",
-        "Upload Form 4 (Qualification Criteria - Compliance) as part of the Technical bid, providing statements and documents to confirm conformity to qualification criteria.",
-        "Submit duly signed Form 8 (Integrity Pact) if stipulated in TIS/AITB.",
-        "Enclose appropriate company legal documents (e.g., Bye-Laws, Registration Certificate, Memorandum of Association, Partnership Agreement, Power of Attorney, Board Resolution).",
-        "Comply with all commercial and other clauses of the Tender Document.",
-        "Maintain confidentiality of the Tender Document and associated correspondence, not sharing or reproducing without the Procuring Entity’s prior written consent.",
-        "Obtain confidentiality undertakings from employees, subcontractors, or holding companies if the Tender Document is shared for bid preparation.",
-        "If applicable, obtain and maintain a valid license under Labour Codes and Rules before and throughout the contract period.",
-        "If applicable, comply with provisions of Labour Codes (Code on Wages 2019, Industrial Relations Code 2020, Code on Social Security 2020, Occupational Safety, Health and Working Conditions 2020) and indemnify the Procuring Entity against related claims.",
-        "If applicable, be solely responsible for submitting all necessary returns under Labour Codes and Rules.",
-        "If applicable, submit monthly returns to the Procuring Entity confirming compliance with Labour Codes and Rules.",
-        "If applicable, pay minimum wages (higher of State/Central Government) to workers, including sub-contractors' workers, via bank transfer.",
-        "If applicable, submit monthly documentary evidence (Bank Statement) of transferring gross minimum wages to workers.",
-        "Certify that the bidder is not from a country sharing a land border with India, or if so, is registered with the Competent Authority and provides a copy of the registration.",
-        "Commit not to subcontract any work to contractors from countries sharing a land border with India unless they are registered with the Competent Authority.",
-        "Attach the Udhyam Registration Certificate (latest) as proof of MSE registration.",
-        "Provide self-certification for the supplier category (Class-I, Class-II Local, or Non-Local) under Public Procurement (Preference to Make in India) Order, 2017.",
-        "For tenders above Rs 10 Crore (for Class-I or Class-II Local Suppliers), provide a certificate from statutory auditors/cost accountant for the supplier category.",
-        "Include local content percentage and location(s) of value addition in the Make in India self-certification.",
-        "Declare eligibility regarding restrictions on procurement from countries notified as ineligible on a reciprocal basis.",
-        "Certify no conflict of interest, competitive pricing, and no unfair/unethical/anti-competitive practices.",
-        "If the contractor is a partnership or a consortium, all partners/consortium members must sign the Integrity Pact.",
-        "If using an agent for Global (Open) or Limited Tenders, the agent must be compulsorily registered.",
-        "An agent not registered with 'The Principal' shall apply for registration with the appropriate unit.",
-        "Registered agents shall file an authenticated Photostat copy (attested by a Notary Public) or original certificate from the Principal confirming the agency agreement.",
-        "The agency agreement shall cover the precise relationship, services rendered, mutual business interests, and explicitly state any commission/remuneration/fees received by the agent or associate.",
-        "Submit agency/dealership/other agreements with foreign principals/OEM on-demand after financial bid opening, detailing all commissions, gratuities, or fees paid/received or to be paid/received concerning the tender process or contract execution."
+        "Upload required technical documents (data, literature, drawings, test reports/certificates from NABL/ILAC/Government lab) to establish full conformity of goods and services to tender specifications (Form 3).",
+        "Provide a clause-by-clause compliance/deviation statement for Technical Specifications, Quality Assurance, and Warranty in a chart form (Form 3), without ambiguity or conditionality, with justification.",
+        "Comply with all requirements detailed in Section VI (Schedule of Requirements) without variation, deviation, or reservation, and fill up Form 2 regarding these requirements maintaining specified numbering and structure.",
+        "Comply with all commercial and other clauses of the Tender Document (Form 5).",
+        "List any deviations from technical specifications, quality assurance, warranty, schedule of requirements, and terms and conditions in their respective designated forms (Form 2, 3, 5) in a chart form, without ambiguity or conditionality, with justification and supporting documents.",
+        "Fill in confirmations and nil deviation statements for all required forms (Technical Specifications, Quality Assurance, Warranty, Schedule of Requirements, Terms and Conditions) even in case of no deviations.",
+        "Ensure that deviations mentioned elsewhere in the bid (outside designated forms 2, 3, 5) shall not be recognized and will be null and void.",
+        "Upload all statements and documents related to terms and conditions compliance/deviations as Form 5.",
+        "Upload the Checklist (Form 6) to confirm compliance with all instructions in the Tender Document.",
+        "Submit a duly signed Form 8 (Integrity Pact) if stipulated in TIS/AITB.",
+        "If the contractor is a partnership or consortium, the Integrity Pact must be signed by all partners or consortium members, and witnessed by authorized representatives.",
+        "Abide by the Integrity Pact; any violation will lead to disqualification and exclusion from future business dealings.",
+        "Do not share or reproduce the Tender Document or associated correspondence with third parties without prior written consent, except with employees, subcontractors, or holding companies for bid preparation.",
+        "Obtain an undertaking of confidentiality from employees, subcontractors, or holding companies if sharing the Tender Document. This obligation applies even if a bid is not submitted or a contract is not awarded.",
+        "Obtain and maintain a valid license under applicable Labour codes and Rules from contract commencement until completion; failure to do so will be a breach of contract.",
+        "Comply with or ensure compliance with provisions of applicable Labour Codes (Code on Wages, Industrial Relations Code, Social Security Code, OSHWC Code) for all labor employed, and indemnify the Procuring Entity against any claims under these codes.",
+        "Submit all necessary returns under Labour Codes and Rules, including monthly returns to the Procuring Entity to confirm compliance.",
+        "Pay workers wages not below the minimum wages (State or Central, whichever is higher) through bank transfer, as per the Code on Wages.",
+        "Submit monthly documentary evidence (Bank Statement) of having transferred gross minimum wages to each worker.",
+        "If acting as an agent, submit agency/dealership/other agreements with foreign principals/OEM on-demand after financial bid opening, detailing all commissions, gratuities, or fees.",
+        "Agents for Global/Limited Tenders must be compulsorily registered or apply for registration with the Principal.",
+        "Registered agents shall file an authenticated, notarized copy or original certificate from the Principal confirming the agency agreement, detailing relationship, services, mutual interests, and all commissions/remunerations received.",
+        "If from a country sharing a land border with India, be registered with the Competent Authority and provide a copy of registration (Form 1.2).",
+        "Do not subcontract work to contractors from countries sharing a land border with India unless they are registered with the Competent Authority.",
+        "Submit the Udhyam Registration Certificate with the Udhyam Registration Number as proof of MSE status, ensuring it is the latest up to the bid submission deadline (Form 1.2).",
+        "Provide a self-certification for supplier category (Class-I/II Local Supplier, Non-Local Supplier) and, for tenders above Rs 10 Crore, a certificate from statutory auditors/cost accountant if claiming Class-I or Class-II Local Supplier status (Form 1.2).",
+        "Provide details of local content percentage and location(s) of value addition (Form 1.2).",
+        "Fulfil any other additional eligibility conditions prescribed in the Tender Document.",
+        "Certify having no conflict of interest and that prices are competitive without unfair/unethical/anti-competitive means or attempts to restrict competition.",
+        "Enclose appropriate legal formation documents (e.g., Bye-Laws, Registration Certificate, MoA, Partnership Agreement, PoA, Board Resolution).",
+        "Furnish statements and documents to confirm conformity to Qualification Criteria (Form 4), including manufacturing factory location, plant/machinery details, quality control arrangements, technical supervisory staff, and labor details.",
+        "Highlight any deviations from Section VIII (Qualification Criteria) in Form 4."
       ],
-      "relaxed": []
+      "relaxed": [
+        "Bidders may add additional details not covered elsewhere in their bid regarding technical specifications and quality assurance.",
+        "Bidders may add additional details not covered elsewhere in their bid regarding the schedule of requirements.",
+        "Bidders may attach more documents than explicitly listed, as required for qualification criteria, and add additional details not covered elsewhere in their bid regarding qualification criteria."
+      ]
     }
   }
 }

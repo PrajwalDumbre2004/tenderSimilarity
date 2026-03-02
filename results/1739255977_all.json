@@ -5,22 +5,24 @@
       "version": "1.0",
       "document_id": "__DOCUMENT_ID__",
       "industry": {
-        "domain": "Information Technology",
+        "domain": "Technology",
         "category": "LED Display Systems",
-        "description": "This tender is for the procurement, supply, installation, and commissioning of outdoor and indoor LED video wall display systems. It includes provisions for essential accessories, mounting structures, and an OEM warranty."
+        "description": "This tender outlines the procurement, supply, installation, and commissioning of outdoor and indoor LED video walls, including their mounting structures and associated accessories. The scope also mandates a 1-year on-site OEM warranty and adherence to technical and certification standards."
       },
       "scope_vectors": {
         "activities": [
-          "procurement",
-          "supply_led_video_walls",
-          "supply_accessories",
+          "procure_led_video_walls",
+          "supply_outdoor_led_video_wall",
+          "supply_indoor_led_video_wall",
+          "install_led_video_wall",
+          "commission_led_video_wall",
+          "supply_standard_accessories",
+          "supply_acp_sheet",
+          "install_acp_sheet",
           "supply_mounting_structure",
-          "installation",
-          "commissioning",
-          "provide_on_site_warranty",
-          "ensure_technical_specification_compliance",
-          "ensure_certification_compliance",
-          "delivery_logistics"
+          "install_mounting_structure",
+          "provide_on_site_oem_warranty",
+          "ensure_product_certification"
         ]
       }
     }
@@ -85,13 +87,7 @@
         "projects_completed": null,
         "relevant_projects": []
       },
-      "certifications": [
-        "CE",
-        "FCC",
-        "CB",
-        "EMC",
-        "ISO Certifications"
-      ],
+      "certifications": [],
       "geographic": {
         "allowed_countries": [],
         "project_location": null
@@ -101,15 +97,11 @@
   "compliance": {
     "compliance": {
       "strict": [
-        "The P4 model outdoor LED Video Wall must comply with all specified technical parameters for construction, performance, maintenance, ports, and connectivity.",
-        "The P2 model indoor LED Video Wall must comply with all specified technical parameters for dimensions, IP ratings, duty cycle, and connectivity options.",
-        "A 1-year On Site OEM Warranty must be provided for all supplied LED Video Wall systems.",
-        "Installation and commissioning services must be included as part of the scope of supply for both LED Video Wall systems.",
-        "The supplied LED Video Wall systems must possess CE, FCC, CB, or EMC certifications.",
-        "The bidder/product must have ISO Certifications.",
-        "The supplied LED Video Wall systems must include a User Manual and a Power cable from the nearest power point as standard accessories.",
-        "An ACP sheet with a minimum depth of 450mm must be supplied at the top of the structure to prevent bird drops at the screen.",
-        "The mounting structure must be made of Mild Steel, include a 100-micron protectomastic primer, and ACP cladding."
+        "Product must possess CE, FCC, CB, EMC, and ISO certifications.",
+        "Bidder must provide a 1-year On-Site OEM Warranty.",
+        "Bidder must supply an ACP sheet (450mm depth) at the top of the structure and a Mild Steel mounting structure with 100 micron protectomastic primer and ACP cladding.",
+        "Installation and commissioning services must be included in the scope of supply.",
+        "Price reduction and liquidated damages for delayed delivery must comply with GeM GTC."
       ],
       "relaxed": []
     }

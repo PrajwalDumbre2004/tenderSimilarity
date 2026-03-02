@@ -3,14 +3,14 @@ Document Comparator DB — Orchestrator Module (DB-backed)
 ========================================================
 
 Drop-in replacement for ``document_comparator.py`` that reads cluster data
-from PostgreSQL (via ``ClusterManagerDB`` / ``ClusterSearcherDB``) instead
-of the filesystem.
+from PostgreSQL (via ``ClusterManagerDB``) instead of the filesystem.
 
 Workflow
 --------
 1. Load the input JSON from the ``results/`` folder (still on disk).
-2. Use ``ClusterSearcherDB.find_cluster_location()`` to identify the best
-   domain and category (reads registry from PostgreSQL).
+2. Read ``cluster_info`` from the input document (injected by
+   ``ClusterManagerDB`` during ingestion) to determine the target
+   domain and category.
 3. Query all documents stored in that cluster from the ``documents`` table.
 4. Compare the input document against each candidate using the selected
    comparator module.
@@ -44,13 +44,8 @@ from typing import Any, Dict, List, Optional
 from dotenv import load_dotenv
 from google import genai
 
-# ── CHANGED: import DB-backed modules instead of filesystem ones ──────────────
-from cluster_search_db import (
-    ClusterSearcherDB,
-    ClusterLocation,
-    LLM_MODEL,
-)
-from cluster_manager_db import ClusterManagerDB
+# ── CHANGED: import DB-backed manager (no longer needs ClusterSearcherDB) ─────
+from cluster_manager_db import ClusterManagerDB, LLM_MODEL
 
 from comparators.scope_comparator import compare_scope
 from comparators.commercial_comparator import compare_commercial_terms
@@ -271,21 +266,22 @@ class DocumentComparatorDB:
     """
 
     def __init__(self, db_manager: ClusterManagerDB = None):
-        # ── CHANGED: no clusters_root; use DB manager + DB searcher ───────
         self._db = db_manager or ClusterManagerDB()
-        self._searcher = ClusterSearcherDB(db_manager=self._db)
         self._gemini_client: Optional[genai.Client] = None
 
     def initialize(self) -> bool:
-        """Initialize the underlying cluster searcher (Qdrant + Gemini)."""
-        ok = self._searcher.initialize()
-        if ok:
-            self._gemini_client = self._searcher.gemini_client
-        if self._gemini_client is None:
+        """Initialize the Gemini LLM client for final ranking."""
+        try:
             api_key = os.getenv("GOOGLE_API_KEY")
-            if api_key:
-                self._gemini_client = genai.Client(api_key=api_key)
-        return ok
+            if not api_key:
+                print("  ⚠ GOOGLE_API_KEY not set — LLM ranking will be skipped.")
+                return True
+            self._gemini_client = genai.Client(api_key=api_key)
+            print("  ✓ Initialized Gemini client")
+            return True
+        except Exception as e:
+            print(f"  ✗ Initialization failed: {e}")
+            return False
 
     def close(self):
         """Close the underlying DB connection."""
@@ -342,71 +338,92 @@ class DocumentComparatorDB:
 
         document_name = input_doc.get("file_name", json_path.stem)
 
-        # ── Step 1: Locate best cluster ────────────────────────────────────
-        industry = (
-            input_doc
-            .get("scope", {})
-            .get("SCOPE", {})
-            .get("industry", {})
-        )
+        # ── Step 1: Read cluster placement from the document ───────────────
+        cluster_info = input_doc.get("cluster_info")
 
-        if not industry:
-            return ComparisonResult(
-                success=False,
-                input_document=document_name,
-                compare_by=compare_by,
-                error="Input JSON has no 'scope.SCOPE.industry' block.",
-            )
+        if not cluster_info:
+            # Fallback: look up domain/category from the DB tables
+            db_cluster = self._db.get_document_cluster_info(json_path.name)
+            if db_cluster:
+                cluster_info = db_cluster
+                print(f"  ℹ 'cluster_info' not in file — resolved from DB")
+            else:
+                return ComparisonResult(
+                    success=False,
+                    input_document=document_name,
+                    compare_by=compare_by,
+                    error="Input JSON has no 'cluster_info' and document was "
+                          f"not found in DB by filename '{json_path.name}'.",
+                )
+
+        domain = cluster_info["domain"]
+        category = cluster_info["category"]
 
         print(f"\n{'=' * 65}")
         print(f"  DOCUMENT COMPARATOR DB  —  compare by: {compare_by.upper()}")
         print(f"{'=' * 65}")
         print(f"  Input : {document_name}")
-        print(f"  Domain: {industry.get('domain', '?')} / {industry.get('category', '?')}")
+        print(f"  Domain: {domain} / {category}")
 
-        print(f"\n[1/4] Locating best cluster …")
-        location: ClusterLocation | None = self._searcher.find_cluster_location(
-            industry
-        )
+        print(f"\n[1/4] Reading cluster placement from document …")
+        print(f"  → {domain} / {category}")
+        print(f"  Placement action: {cluster_info.get('action', 'N/A')}")
+        print(f"  Reasoning: {cluster_info.get('reasoning', 'N/A')}")
 
-        if location is None:
-            return ComparisonResult(
-                success=False,
-                input_document=document_name,
-                compare_by=compare_by,
-                error="No clusters exist in the system yet.",
-            )
-
-        print(f"  → {location.domain} / {location.category} "
-              f"({location.document_count} docs)")
-        print(f"  Reasoning: {location.reasoning}")
-
-        # ── Step 2: Gather candidate JSONs from PostgreSQL ─────────────────
-        # ── CHANGED: query DB instead of globbing filesystem ───────────────
-        print(f"\n[2/4] Loading candidates from DB: "
-              f"{location.domain} / {location.category}")
-
-        db_docs = self._db.get_documents_in_cluster(
-            location.domain, location.category
-        )
-
-        # Exclude the input document itself (match by file_name / stem)
+        # ── Step 2: Gather candidate JSONs (3-tier fallback) ───────────────
         input_file_stem = json_path.stem
+        search_tier = ""  # tracks which tier supplied the candidates
+
+        # Tier 1: Same domain, same category
+        print(f"\n[2/4] Loading candidates from DB …")
+        print(f"  Tier 1 — same cluster: {domain} / {category}")
+        db_docs = self._db.get_documents_in_cluster(domain, category)
         db_docs = [
             d for d in db_docs
             if Path(d["filename"]).stem != input_file_stem
         ]
+
+        if db_docs:
+            search_tier = "Tier 1 (same category)"
+        else:
+            # Tier 2: Same domain, other categories
+            print(f"  ⚠ No other docs in {domain}/{category} — "
+                  f"expanding to other categories in '{domain}'")
+            db_docs = self._db.get_documents_in_domain(
+                domain, exclude_category=category
+            )
+            db_docs = [
+                d for d in db_docs
+                if Path(d["filename"]).stem != input_file_stem
+            ]
+
+            if db_docs:
+                search_tier = "Tier 2 (same domain, other categories)"
+            else:
+                # Tier 3: All other documents across all domains
+                print(f"  ⚠ No other docs in domain '{domain}' — "
+                      f"expanding to all documents in DB")
+                db_docs = self._db.get_all_documents_with_data(
+                    exclude_domain=""
+                )
+                db_docs = [
+                    d for d in db_docs
+                    if Path(d["filename"]).stem != input_file_stem
+                ]
+                search_tier = "Tier 3 (all documents)"
 
         if not db_docs:
             return ComparisonResult(
                 success=False,
                 input_document=document_name,
                 compare_by=compare_by,
-                domain=location.domain,
-                category=location.category,
-                error="No other documents found in the cluster to compare against.",
+                domain=domain,
+                category=category,
+                error="No other documents found in the entire system to "
+                      "compare against.",
             )
 
+        print(f"  Search tier : {search_tier}")
         print(f"  Found {len(db_docs)} candidate(s):")
         for d in db_docs:
             print(f"    • {d['filename']}")
@@ -448,8 +465,8 @@ class DocumentComparatorDB:
                 success=False,
                 input_document=document_name,
                 compare_by=compare_by,
-                domain=location.domain,
-                category=location.category,
+                domain=domain,
+                category=category,
                 error="All comparisons failed.",
             )
 
@@ -522,8 +539,8 @@ class DocumentComparatorDB:
             success=True,
             input_document=document_name,
             compare_by=compare_by,
-            domain=location.domain,
-            category=location.category,
+            domain=domain,
+            category=category,
             best_match=best,
             all_candidates=all_candidates,
             llm_best_match=llm_best,
